@@ -1,6 +1,7 @@
 // Write the choice questions as Qualtrics Advanced Format TXT, to import instead of pasting question by question.
 // One file per block plus one with all blocks, in survey_formatter/qualtrics/.
-// Usage: node build/export-qualtrics.mjs --design CHD [--block 1] [--pipe-titles yes] [--base <image base URL>]
+// Usage: node build/export-qualtrics.mjs --design CHD [--block 1] [--cells text|image] [--pipe-titles yes] [--base <image base URL>]
+// --cells text (default): icon and label as separate image and text, styled for phones; image: one compiled PNG per cell
 // Import in Qualtrics: survey editor > Tools > Import/Export > Import Survey, choose the .txt file.
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -20,6 +21,9 @@ const version = VERSIONS.find(v => v.id === args.design);
 if (!version) throw new Error(`Give --design, one of: ${VERSIONS.map(v => v.id).join(', ')}`);
 const titlePipes = ['yes', 'true', '1'].includes(String(args['pipe-titles']).toLowerCase());
 const imageBase = args.base ?? DEFAULT_BASE;
+const cells = args.cells ?? 'text';
+if (!['text', 'image'].includes(cells)) throw new Error('--cells must be text or image');
+const legacy = cells === 'text';
 
 const { rows } = parseCsv(await readFile(path.join(ROOT, 'Surveys', version.file), 'utf8'));
 const { order, titles } = parseDefs(JSON.parse(await readFile(path.join(ROOT, 'def', version.attrs), 'utf8')), version.attrs);
@@ -31,7 +35,7 @@ const oneLine = html => html.replace(/>\s+</g, '><').replace(/\s*\n\s*/g, ' ').t
 function blockText(block, sets) {
   const questions = sets.map((set, i) => {
     const n = i + 1;
-    const html = questionHtml(n, set, { versionId: version.id, block, imageBase, order, titles, titlePipes });
+    const html = questionHtml(n, set, { versionId: version.id, block, imageBase, order, titles, titlePipes, legacy });
     return [
       '[[Question:MC:SingleAnswer:Horizontal]]',
       `[[ID:${version.id}_b${block}_q${String(n).padStart(2, '0')}]]`,

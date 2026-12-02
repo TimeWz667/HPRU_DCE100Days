@@ -99,13 +99,19 @@ const CELL_FIRST = 'border: 1px solid rgb(204, 204, 204); padding: 8px 4px; font
 
 const escapeAttr = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 
+// Icon + text cells (icon image and label as real text). Sized for phones, matching q.css:
+// icon at 42% of the cell (at most 110 px), label centred in a font that scales with the screen and wraps.
+const CELL_TEXT = 'border: 1px solid rgb(204, 204, 204); padding: 6px 4px; text-align: center; vertical-align: middle;';
+const ICON_STYLE = 'display: block; width: 42%; max-width: 110px; height: auto; margin: 0 auto 4px;';
+const LABEL_STYLE = 'font-size: clamp(13px, 4vw, 16px); line-height: 1.3; overflow-wrap: break-word; hyphens: auto;';
+
 function renderLegacyCell(key, row) {
   const code = row[`${key}_C`];
   const img = code === undefined || code === ''
     ? ''
-    : `<img src="${ICON_BASE}Attr_${ATTRIBUTES[key].icon}_${code}.png" style="width: 35%;">\n\t\t\t\t`;
-  return `\t\t\t\t<td style="${CELL}">
-\t\t\t\t<div>${img}<div>${row[key]}</div>
+    : `<img src="${ICON_BASE}Attr_${ATTRIBUTES[key].icon}_${code}.png" alt="" style="${ICON_STYLE}">\n\t\t\t\t`;
+  return `\t\t\t\t<td style="${CELL_TEXT}">
+\t\t\t\t<div>${img}<div style="${LABEL_STYLE}">${row[key]}</div>
 \t\t\t\t</div>
 \t\t\t\t</td>`;
 }
@@ -135,7 +141,7 @@ ${legacy ? renderLegacyCell(key, set.alt2) : renderImageCell(key, n, 2, set.alt2
   return `<div>
 <h4>Question: ${n}</h4>
 
-<table style="width: 100%; border-collapse: collapse; border: 1px solid rgb(204, 204, 204); font-family: Arial, sans-serif;">
+<table style="width: 100%;${legacy ? ' table-layout: fixed;' : ''} border-collapse: collapse; border: 1px solid rgb(204, 204, 204); font-family: Arial, sans-serif;">
 \t<colgroup>
 \t\t<col style="width: 26%;">
 \t\t<col style="width: 37%;">
