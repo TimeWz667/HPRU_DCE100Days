@@ -1,4 +1,4 @@
-Block,Set,Alt,PHSM,VACCINE,DURATION,FINANACES,EDUCATION,DEATH,INFECTION,PHSM_C,VACCINE_C,DURATION_C,FINANACES_C,EDUCATION_C,DEATH_C,INFECTION_C
+Block,Set,Alt,PHSM,VACCINE,DURATION,FINANCES,EDUCATION,DEATH,INFECTION,PHSM_C,VACCINE_C,DURATION_C,FINANCES_C,EDUCATION_C,DEATH_C,INFECTION_C
 1,set11,alt1,Lockdown,Not available,3 months,2 in 5 businesses close,5 falling behind in 25 children ,150 deaths per day,90%,2,0,3,2,5,150,90
 1,set11,alt2,Basic measures,Available,6 months,No businesses close,10 falling behind in 25 children,100 deaths per day,50%,0,1,6,0,10,100,50
 1,set16,alt1,Reduced social contact,Not available,9 months,One in 5 businesses close,10 falling behind in 25 children,150 deaths per day,25%,1,0,9,1,10,150,25

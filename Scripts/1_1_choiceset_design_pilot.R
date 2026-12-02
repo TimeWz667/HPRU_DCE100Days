@@ -77,13 +77,13 @@ within_eli <- cs_cont %>%
   mutate(
     eli = case_when(
       PHSM == 0 ~ case_when(
-        FINANACES == 2 ~ F,
+        FINANCES == 2 ~ F,
         DEATH == 150 ~ F,
         INFECTION == 90 ~ F,
         T ~ T
       ),
       PHSM == 2 ~ case_when(
-        FINANACES == 0 ~ F,
+        FINANCES == 0 ~ F,
         DEATH == 50 ~ F,
         INFECTION == 25 ~ F,
         T ~ T
