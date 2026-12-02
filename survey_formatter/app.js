@@ -1,4 +1,4 @@
-import { ACTIVE_VERSIONS, ATTRIBUTES, ICON_BASE, VERSIONS, altText, groupByBlock, imagePath, parseCsv, parseDefs } from './shared.js';
+import { ACTIVE_VERSIONS, ATTRIBUTES, ICON_BASE, VERSIONS, altText, groupByBlock, imagePath, parseCsv, parseDefs, titleField, titlePipe } from './shared.js';
 
 const SURVEY_DIR = '../Surveys/';
 const DEF_DIR = '../def/';
@@ -34,21 +34,24 @@ function renderLegacyCell(key, row) {
 \t\t\t\t</td>`;
 }
 
+// Row title: the name_display text, or its embedded-data pipe when titles are set in the Survey Flow
+const titleFor = (key, titlePipes) => (titlePipes ? titlePipe(key) : state.titles[key]);
+
 // alt text carries the same label that is drawn into the image
-function renderImageCell(key, n, altNo, block, row) {
+function renderImageCell(key, n, altNo, block, row, titlePipes) {
   const src = IMAGE_BASE + imagePath(currentVersion().id, block, n, altNo, key);
-  const alt = escapeAttr(altText(state.titles[key], row[key]));
+  const alt = escapeAttr(altText(titleFor(key, titlePipes), row[key]));
   return `				<td style="${CELL}">
 				<img src="${src}" alt="${alt}" style="width: 95%; display: block; margin: 0 auto;">
 				</td>`;
 }
 
 // block: the value written into the image URL (BLOCK_PIPE for Qualtrics, a number for previews)
-function renderQuestion(n, set, { block, legacy = false }) {
+function renderQuestion(n, set, { block, legacy = false, titlePipes = false }) {
   const rows = state.order.map(key => `\t\t\t<tr>
-\t\t\t\t<td style="${CELL_FIRST}">${state.titles[key]}</td>
-${legacy ? renderLegacyCell(key, set.alt1) : renderImageCell(key, n, 1, block, set.alt1)}
-${legacy ? renderLegacyCell(key, set.alt2) : renderImageCell(key, n, 2, block, set.alt2)}
+\t\t\t\t<td style="${CELL_FIRST}">${titleFor(key, titlePipes)}</td>
+${legacy ? renderLegacyCell(key, set.alt1) : renderImageCell(key, n, 1, block, set.alt1, titlePipes)}
+${legacy ? renderLegacyCell(key, set.alt2) : renderImageCell(key, n, 2, block, set.alt2, titlePipes)}
 \t\t\t</tr>`).join('\n');
   return `<div>
 <h4>Question: ${n}</h4>
@@ -129,9 +132,11 @@ function renderQuestions() {
         // Copied HTML carries the selected block's number; the pipe is only for surveys with embedded data "block"
         const copyBlock = el('pipe')?.checked ? BLOCK_PIPE : state.block;
         const useIframe = el('iframe')?.checked ?? false;
+        // Copied HTML pipes the row titles from embedded data; the preview shows the names themselves
+        const titlePipes = el('pipe-titles')?.checked ?? false;
         const html = useIframe
           ? iframeSnippet(n, copyBlock, `${PAGES_BASE}survey_formatter/`)
-          : renderQuestion(n, set, { block: copyBlock, legacy });
+          : renderQuestion(n, set, { block: copyBlock, legacy, titlePipes });
         const ok = await copyText(html);
         // The iframe preview loads the local q.html so it shows the current files, not what is on GitHub Pages
         el('preview').innerHTML = useIframe
@@ -183,4 +188,14 @@ const select = el('version');
 select.replaceChildren(...ACTIVE_VERSIONS.map(v => new Option(v.label, v.file)));
 select.onchange = () => loadVersion(select.value);
 el('reset').onclick = () => { state.copied.clear(); renderQuestions(); };
+// Embedded data to set at the top of the Survey Flow when row titles are piped
+el('fields').onclick = async () => {
+  const text = state.order.map(key => `${titleField(key)} = ${state.titles[key]}`).join('\n');
+  const ok = await copyText(text);
+  el('preview-title').textContent = 'Survey Flow: Set Embedded Data (one field per line)';
+  el('preview').replaceChildren();
+  el('raw').value = text;
+  el('raw').hidden = false;
+  showMessage(ok ? '' : 'The browser blocked copying. Copy the fields from the box below instead.');
+};
 loadVersion(select.value);

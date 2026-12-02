@@ -32,6 +32,16 @@ The copied HTML has the selected block number in the image URLs. Tick the checkb
 - The first column font scales with screen width.
 - Alt text is `<attribute>: <label>` and is fixed when pasted. Changing an image's file never needs a re-paste (the URL stays the same), but changing a label does.
 
+## Row titles from embedded data (rename without re-pasting)
+
+Row titles come from `name_display` in `def/*.json`. Tick **Row titles from embedded data** to copy HTML whose titles (and the title part of each alt text) are Qualtrics pipes, `${e://Field/disp_<KEY>}`, instead of fixed text. The preview still shows the names.
+
+1. Click **Show Survey Flow fields**. It lists one `disp_<KEY> = <name_display>` per attribute for the selected version.
+2. In Qualtrics, add a **Set Embedded Data** element at the top of the Survey Flow with those fields and values.
+3. Paste the questions with the box ticked. Check one question in Preview: an empty row title means a field is missing or misspelt.
+
+To rename an attribute later, change `name_display` in `def/*.json` and the matching value in the Survey Flow. No re-paste or release is needed. `npm run changed` still reports the alt text change; for questions pasted with piped titles, a change only in the title part needs no re-paste.
+
 ## iframe version (alternative)
 
 Tick **iframe snippet (needs GitHub Pages)** to copy a one-line `<iframe>` pointing at `q.html` instead of the table. `q.html?design=CHD&block=3&q=7` builds that question live from `Surveys/`, `def/` and `Icons/`. See [HOSTING.md](HOSTING.md) for setup and trade-offs.

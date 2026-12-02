@@ -85,3 +85,8 @@ export function imagePath(id, block, n, alt, key) {
 
 // Alt text of a compiled cell image; also recorded in dist/manifest.json to detect when pasted HTML is out of date
 export const altText = (title, label) => `${title}: ${label}`;
+
+// Row titles as Qualtrics embedded data, so they can be renamed in the Survey Flow without re-pasting.
+// Field names: disp_<name_short>, e.g. disp_PHSM.
+export const titleField = key => `disp_${key}`;
+export const titlePipe = key => `\${e://Field/${titleField(key)}}`;
