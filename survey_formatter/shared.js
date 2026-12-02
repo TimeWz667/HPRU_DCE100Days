@@ -1,6 +1,6 @@
 // DOM-free helpers shared by the browser app (app.js) and the Node image compiler (build/compile.mjs)
 
-export const ICON_BASE = 'https://raw.githubusercontent.com/TimeWz667/HPRU_DCE100Days/refs/heads/main/Icons/';
+export const ICON_BASE = 'https://cdn.jsdelivr.net/gh/TimeWz667/HPRU_DCE100Days@main/Icons/';
 
 // id: output folder name; attrs: attribute definition file whose order sets the table row order
 // hold: true => not compiled and not offered in the app for now

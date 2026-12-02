@@ -39,7 +39,7 @@ To release a design version for analysis, tag it (for example `design-pilot-v1`)
 | `.claude/skills/` | Claude Code skills: `read-design` (read and check the design) and `compose-survey-form` (build Qualtrics questions) |
 | `survey_formatter/` | Builds the Qualtrics tables and images; see its [README](survey_formatter/README.md) and [HOSTING.md](survey_formatter/HOSTING.md) |
 
-Live survey links use this repo's name (jsDelivr on the `release` branch, raw GitHub and GitHub Pages). Do not rename the repo or rewrite its history.
+Live survey links use this repo's name (jsDelivr on the `release` branch for images and on `main` for icons, and GitHub Pages). Do not rename the repo or rewrite its history.
 
 ## Attribute template
 
