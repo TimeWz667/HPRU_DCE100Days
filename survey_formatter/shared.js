@@ -14,16 +14,31 @@ export const VERSIONS = [
 export const ACTIVE_VERSIONS = VERSIONS.filter(v => !v.hold);
 
 // icon: name used in Icons/Attr_<icon>_<code>.png
+// Row titles come from name_display in def/*.json (see parseDefs), not from here
 export const ATTRIBUTES = {
-  PHSM: { title: 'Measures', icon: 'PHSM' },
-  DURATION: { title: 'Duration', icon: 'Duration' },
-  VACCINE: { title: 'Vaccine', icon: 'Vaccine' },
-  INFECTION: { title: 'Infection', icon: 'Infection' },
-  HOSP: { title: 'Hospital admissions', icon: 'Hosp' },
-  DEATH: { title: 'Death', icon: 'Death' },
-  FINANCES: { title: 'Finances', icon: 'Finances' },
-  EDUCATION: { title: 'Education', icon: 'Education' },
+  PHSM: { icon: 'PHSM' },
+  DURATION: { icon: 'Duration' },
+  VACCINE: { icon: 'Vaccine' },
+  INFECTION: { icon: 'Infection' },
+  HOSP: { icon: 'Hosp' },
+  DEATH: { icon: 'Death' },
+  FINANCES: { icon: 'Finances' },
+  EDUCATION: { icon: 'Education' },
 };
+
+// Attribute definitions (def/*.json) -> row order and row titles.
+// name_display is required: it is the row title shown in the form, so keep it to short words that wrap well.
+export function parseDefs(defs, file = 'attribute definitions') {
+  const order = [], titles = {};
+  for (const a of defs) {
+    if (!a.name_short) throw new Error(`${file}: an attribute has no name_short`);
+    if (typeof a.name_display !== 'string' || !a.name_display.trim()) throw new Error(`${file}: ${a.name_short} has no name_display`);
+    if (!ATTRIBUTES[a.name_short]) throw new Error(`${file}: ${a.name_short} has no icon entry in ATTRIBUTES (shared.js)`);
+    order.push(a.name_short);
+    titles[a.name_short] = a.name_display.trim();
+  }
+  return { order, titles };
+}
 
 export function parseCsv(text) {
   const rows = [];
@@ -69,4 +84,4 @@ export function imagePath(id, block, n, alt, key) {
 }
 
 // Alt text of a compiled cell image; also recorded in dist/manifest.json to detect when pasted HTML is out of date
-export const altText = (key, label) => `${ATTRIBUTES[key].title}: ${label}`;
+export const altText = (title, label) => `${title}: ${label}`;

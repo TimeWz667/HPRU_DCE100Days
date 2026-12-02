@@ -1,4 +1,4 @@
-import { ACTIVE_VERSIONS, ATTRIBUTES, ICON_BASE, VERSIONS, altText, groupByBlock, imagePath, parseCsv } from './shared.js';
+import { ACTIVE_VERSIONS, ATTRIBUTES, ICON_BASE, VERSIONS, altText, groupByBlock, imagePath, parseCsv, parseDefs } from './shared.js';
 
 const SURVEY_DIR = '../Surveys/';
 const DEF_DIR = '../def/';
@@ -19,7 +19,7 @@ const CELL = 'border: 1px solid rgb(204, 204, 204); padding: 8px;';
 const CELL_FIRST = 'border: 1px solid rgb(204, 204, 204); padding: 8px 4px; font-size: clamp(11px, 3.4vw, 16px); overflow-wrap: break-word; hyphens: auto;';
 
 const el = id => document.getElementById(id);
-const state = { order: [], blocks: {}, block: null, copied: new Set() };
+const state = { order: [], titles: {}, blocks: {}, block: null, copied: new Set() };
 const escapeAttr = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 const currentVersion = () => VERSIONS.find(v => v.file === el('version').value);
 
@@ -37,7 +37,7 @@ function renderLegacyCell(key, row) {
 // alt text carries the same label that is drawn into the image
 function renderImageCell(key, n, altNo, block, row) {
   const src = IMAGE_BASE + imagePath(currentVersion().id, block, n, altNo, key);
-  const alt = escapeAttr(altText(key, row[key]));
+  const alt = escapeAttr(altText(state.titles[key], row[key]));
   return `				<td style="${CELL}">
 				<img src="${src}" alt="${alt}" style="width: 95%; display: block; margin: 0 auto;">
 				</td>`;
@@ -46,7 +46,7 @@ function renderImageCell(key, n, altNo, block, row) {
 // block: the value written into the image URL (BLOCK_PIPE for Qualtrics, a number for previews)
 function renderQuestion(n, set, { block, legacy = false }) {
   const rows = state.order.map(key => `\t\t\t<tr>
-\t\t\t\t<td style="${CELL_FIRST}">${ATTRIBUTES[key].title}</td>
+\t\t\t\t<td style="${CELL_FIRST}">${state.titles[key]}</td>
 ${legacy ? renderLegacyCell(key, set.alt1) : renderImageCell(key, n, 1, block, set.alt1)}
 ${legacy ? renderLegacyCell(key, set.alt2) : renderImageCell(key, n, 2, block, set.alt2)}
 \t\t\t</tr>`).join('\n');
@@ -166,7 +166,7 @@ async function loadVersion(file) {
     const { attrs } = VERSIONS.find(v => v.file === file);
     const [csv, def] = await Promise.all([fetchOk(SURVEY_DIR + file), fetchOk(DEF_DIR + attrs)]);
     const { rows } = parseCsv(await csv.text());
-    state.order = (await def.json()).map(a => a.name_short);
+    ({ order: state.order, titles: state.titles } = parseDefs(await def.json(), attrs));
     state.blocks = groupByBlock(rows);
     state.block = Object.keys(state.blocks)[0];
   } catch (err) {

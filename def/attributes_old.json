@@ -2,6 +2,7 @@
   {
     "name": "Public health measures",
     "name_short": "PHSM",
+    "name_display": "Measure",
     "levels": [
       {"value": 0, "text": "Basic measures"},
       {"value": 1, "text": "Reduced social contact"},
@@ -11,6 +12,7 @@
   {
     "name": "Duration of measures",
     "name_short": "DURATION",
+    "name_display": "Duration of measure",
     "levels": [
       {"value": 3, "text": "3 months"},
       {"value": 6, "text": "6 months"},
@@ -20,6 +22,7 @@
   {
     "name": "Family infection risk in the next 12 months",
     "name_short": "INFECTION",
+    "name_display": "Infection",
     "levels": [
       {"value": 25, "text": "25% risk"},
       {"value": 50, "text": "50% risk"},
@@ -29,6 +32,7 @@
   {
     "name": "Excess deaths per day",
     "name_short": "DEATH",
+    "name_display": "Death",
     "levels": [
       {"value": 50, "text": "50 deaths"},
       {"value": 100, "text": "100 deaths"},
@@ -38,6 +42,7 @@
   {
     "name": "Local businesses",
     "name_short": "FINANCES",
+    "name_display": "Finances",
     "levels": [
       {"value": 0, "text": "No impact"},
       {"value": 1, "text": "1 in 5 close"},
@@ -47,6 +52,7 @@
   {
     "name": "Vaccine availability",
     "name_short": "VACCINE",
+    "name_display": "Vaccine",
     "levels": [
       {"value": 0, "text": "Not available"},
       {"value": 1, "text": "Probably available"}

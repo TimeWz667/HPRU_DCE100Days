@@ -43,7 +43,9 @@ Live survey links use this repo's name (jsDelivr on the `release` branch, raw Gi
 
 ## Attribute template
 
-`def/attributes_template.json` is the reference format for attribute definitions. It is not used by any active survey version. Copy it to start a new `def/attributes_<version>.json`, then keep only the attributes that version shows, in display order. Fields are described in the `read-design` skill. The pre-pilot script `Scripts/1_1_choiceset_design_pilot.R` still reads it.
+`def/attributes_template.json` is the reference format for attribute definitions. It is not used by any active survey version. Copy it to start a new `def/attributes_<version>.json`, then keep only the attributes that version shows, in display order. Fields are described in the `read-design` skill.
+
+Every attribute needs `name_display`: it is the row title in the survey form and the start of each image's alt text. Use short words that wrap well on a phone, e.g. `Hospital admissions`, not `Hospitalisation per day`. `name` is the full descriptive name and is not shown. The pre-pilot script `Scripts/1_1_choiceset_design_pilot.R` still reads it.
 
 ## Study stage
 
