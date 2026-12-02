@@ -31,7 +31,7 @@
   {
     "name": "Local businesses",
     "name_short": "FINANCES",
-    "name_display": "Finances",
+    "name_display": "Local businesses",
     "levels": [
       {"value": 0, "text": "No impact"},
       {"value": 1, "text": "1 in 5 close"},
@@ -50,7 +50,7 @@
   {
     "name": "Excess deaths",
     "name_short": "DEATH",
-    "name_display": "Death",
+    "name_display": "Deaths",
     "levels": [
       {"value": 50, "text": "50 deaths per day"},
       {"value": 100, "text": "100 deaths per day"},
@@ -60,7 +60,7 @@
   {
     "name": "Family infection risk in the next 12 months",
     "name_short": "INFECTION",
-    "name_display": "Infection",
+    "name_display": "Infection risks",
     "levels": [
       {"value": 25, "text": "25% risk"},
       {"value": 50, "text": "50% risk"},

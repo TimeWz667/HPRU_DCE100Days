@@ -22,7 +22,7 @@
   {
     "name": "Family infection risk in the next 12 months",
     "name_short": "INFECTION",
-    "name_display": "Infection",
+    "name_display": "Infection risks",
     "levels": [
       {"value": 25, "text": "25% risk"},
       {"value": 50, "text": "50% risk"},
