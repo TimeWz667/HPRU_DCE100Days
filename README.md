@@ -22,7 +22,7 @@ Dependency runs one way: analysis depends on design, never the reverse. Code her
 
 The analysis repo fetches these files with its `R/fetch_design.R`. Treat their paths and columns as a contract: renaming, moving or changing the format of one means updating that script too.
 
-- `def/attributes.json`, `def/attributes_chd.json`, `def/attributes_old.json`
+- `def/attributes_chd.json`, `def/attributes_old.json`
 - `Surveys/` choice-set designs: `Survey_{CHD,OLD}_*`, `Blocks_*`, `full_surveys_prepilot*.csv`, `test_surveys.csv`
 - `.claude/skills/read-design/` (`SKILL.md`, `read_design.R`): how to read and check the design
 
@@ -32,7 +32,7 @@ To release a design version for analysis, tag it (for example `design-pilot-v1`)
 
 | Path | Contents |
 | --- | --- |
-| `def/` | Attribute definitions and levels |
+| `def/` | Attribute definitions and levels: `attributes_chd.json`, `attributes_old.json` (in use) and `attributes_template.json` (template; see below) |
 | `Scripts/` | Choice-set design scripts (`idefix`) |
 | `Surveys/` | Design outputs written by `Scripts/` |
 | `Icons/` | Attribute icons |
@@ -40,6 +40,10 @@ To release a design version for analysis, tag it (for example `design-pilot-v1`)
 | `survey_formatter/` | Builds the Qualtrics tables and images; see its [README](survey_formatter/README.md) and [HOSTING.md](survey_formatter/HOSTING.md) |
 
 Live survey links use this repo's name (jsDelivr on the `release` branch, raw GitHub and GitHub Pages). Do not rename the repo or rewrite its history.
+
+## Attribute template
+
+`def/attributes_template.json` is the reference format for attribute definitions. It is not used by any active survey version. Copy it to start a new `def/attributes_<version>.json`, then keep only the attributes that version shows, in display order. Fields are described in the `read-design` skill. The pre-pilot script `Scripts/1_1_choiceset_design_pilot.R` still reads it.
 
 ## Study stage
 
