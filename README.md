@@ -24,6 +24,7 @@ The analysis repo fetches these files with its `R/fetch_design.R`. Treat their p
 
 - `def/attributes.json`, `def/attributes_chd.json`, `def/attributes_old.json`
 - `Surveys/` choice-set designs: `Survey_{CHD,OLD}_*`, `Blocks_*`, `full_surveys_prepilot*.csv`, `test_surveys.csv`
+- `.claude/skills/read-design/` (`SKILL.md`, `read_design.R`): how to read and check the design
 
 To release a design version for analysis, tag it (for example `design-pilot-v1`). The analysis repo pins to that tag.
 
@@ -35,6 +36,7 @@ To release a design version for analysis, tag it (for example `design-pilot-v1`)
 | `Scripts/` | Choice-set design scripts (`idefix`) |
 | `Surveys/` | Design outputs written by `Scripts/` |
 | `Icons/` | Attribute icons |
+| `.claude/skills/` | Claude Code skills: `read-design` (read and check the design) and `compose-survey-form` (build Qualtrics questions) |
 | `survey_formatter/` | Builds the Qualtrics tables and images; see its [README](survey_formatter/README.md) and [HOSTING.md](survey_formatter/HOSTING.md) |
 
 Live survey links use this repo's name (jsDelivr on the `release` branch, raw GitHub and GitHub Pages). Do not rename the repo or rewrite its history.
