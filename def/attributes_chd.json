@@ -2,6 +2,7 @@
   {
     "name": "Public health measures",
     "name_short": "PHSM",
+    "name_display": "Measure",
     "levels": [
       {"value": 0, "text": "Basic measures"},
       {"value": 1, "text": "Reduced social contact"},
@@ -11,6 +12,7 @@
   {
     "name": "Duration of measures",
     "name_short": "DURATION",
+    "name_display": "Duration of measure",
     "levels": [
       {"value": 3, "text": "3 months"},
       {"value": 6, "text": "6 months"},
