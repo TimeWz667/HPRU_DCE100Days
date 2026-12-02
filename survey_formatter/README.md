@@ -32,6 +32,17 @@ The copied HTML has the selected block number in the image URLs. Tick the checkb
 - The first column font scales with screen width.
 - Alt text is `<attribute>: <label>` and is fixed when pasted. Changing an image's file never needs a re-paste (the URL stays the same), but changing a label does.
 
+## Import a block into Qualtrics (instead of pasting)
+
+`npm run export-qualtrics -- --design CHD` writes Qualtrics Advanced Format files to `qualtrics/`: `CHD_block1.txt` to `CHD_block4.txt` and `CHD_all_blocks.txt`. Each block has its 12 questions in order, one per page, as single-answer multiple choice with choices "Version 1" and "Version 2". Question IDs are `CHD_b<block>_q<NN>`, so exported data columns match the design.
+
+- Options: `--block 2` (one block only), `--pipe-titles yes` (row titles from embedded data; also writes `CHD_survey_flow_fields.txt`), `--base <URL>` (image host; default jsDelivr `@release`).
+- Import: survey editor > Tools > Import/Export > Import Survey, then pick the file.
+- Image URLs carry the literal block number, so no `block` embedded data is needed.
+- Re-run after any change to `Surveys/`, `def/` or the question layout; the files are generated, do not edit them.
+
+Not yet confirmed in Qualtrics (check on a test survey first): that the HTML table and images survive the import, and whether importing into an existing survey adds the block or replaces content.
+
 ## Row titles from embedded data (rename without re-pasting)
 
 Row titles come from `name_display` in `def/*.json`. Tick **Row titles from embedded data** to copy HTML whose titles (and the title part of each alt text) are Qualtrics pipes, `${e://Field/disp_<KEY>}`, instead of fixed text. The preview still shows the names.

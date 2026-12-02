@@ -1,4 +1,4 @@
-import { ACTIVE_VERSIONS, ATTRIBUTES, ICON_BASE, VERSIONS, altText, groupByBlock, imagePath, parseCsv, parseDefs, titleField, titlePipe } from './shared.js';
+import { ACTIVE_VERSIONS, VERSIONS, groupByBlock, parseCsv, parseDefs, questionHtml, titleField } from './shared.js';
 
 const SURVEY_DIR = '../Surveys/';
 const DEF_DIR = '../def/';
@@ -14,67 +14,16 @@ const PAGES_BASE = new URLSearchParams(location.search).get('pages') ?? 'https:/
 // Height measured from q.html at 320-700 px wide: 150% of the width fits phones, capped for desktop
 const IFRAME_STYLE = 'width: 100%; height: min(150vw, 880px); border: 0;';
 
-const CELL = 'border: 1px solid rgb(204, 204, 204); padding: 8px;';
-// First column: font scales with the viewport (inline styles cannot use media queries) and long words wrap
-const CELL_FIRST = 'border: 1px solid rgb(204, 204, 204); padding: 8px 4px; font-size: clamp(11px, 3.4vw, 16px); overflow-wrap: break-word; hyphens: auto;';
-
 const el = id => document.getElementById(id);
 const state = { order: [], titles: {}, blocks: {}, block: null, copied: new Set() };
-const escapeAttr = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 const currentVersion = () => VERSIONS.find(v => v.file === el('version').value);
-
-function renderLegacyCell(key, row) {
-  const code = row[`${key}_C`];
-  const img = code === undefined || code === ''
-    ? ''
-    : `<img src="${ICON_BASE}Attr_${ATTRIBUTES[key].icon}_${code}.png" style="width: 35%;">\n\t\t\t\t`;
-  return `\t\t\t\t<td style="${CELL}">
-\t\t\t\t<div>${img}<div>${row[key]}</div>
-\t\t\t\t</div>
-\t\t\t\t</td>`;
-}
-
-// Row title: the name_display text, or its embedded-data pipe when titles are set in the Survey Flow
-const titleFor = (key, titlePipes) => (titlePipes ? titlePipe(key) : state.titles[key]);
-
-// alt text carries the same label that is drawn into the image
-function renderImageCell(key, n, altNo, block, row, titlePipes) {
-  const src = IMAGE_BASE + imagePath(currentVersion().id, block, n, altNo, key);
-  const alt = escapeAttr(altText(titleFor(key, titlePipes), row[key]));
-  return `				<td style="${CELL}">
-				<img src="${src}" alt="${alt}" style="width: 95%; display: block; margin: 0 auto;">
-				</td>`;
-}
 
 // block: the value written into the image URL (BLOCK_PIPE for Qualtrics, a number for previews)
 function renderQuestion(n, set, { block, legacy = false, titlePipes = false }) {
-  const rows = state.order.map(key => `\t\t\t<tr>
-\t\t\t\t<td style="${CELL_FIRST}">${titleFor(key, titlePipes)}</td>
-${legacy ? renderLegacyCell(key, set.alt1) : renderImageCell(key, n, 1, block, set.alt1, titlePipes)}
-${legacy ? renderLegacyCell(key, set.alt2) : renderImageCell(key, n, 2, block, set.alt2, titlePipes)}
-\t\t\t</tr>`).join('\n');
-  return `<div>
-<h4>Question: ${n}</h4>
-
-<table style="width: 100%; border-collapse: collapse; border: 1px solid rgb(204, 204, 204); font-family: Arial, sans-serif;">
-\t<colgroup>
-\t\t<col style="width: 26%;">
-\t\t<col style="width: 37%;">
-\t\t<col style="width: 37%;">
-\t</colgroup>
-\t<thead>
-\t\t<tr style="background-color: rgb(242, 242, 242);">
-\t\t\t<th style="${CELL_FIRST} text-align: left;">Attribute</th>
-\t\t\t<th style="${CELL} text-align: left;">Version 1</th>
-\t\t\t<th style="${CELL} text-align: left;">Version 2</th>
-\t\t</tr>
-\t</thead>
-\t<tbody>
-${rows}
-\t</tbody>
-</table>
-Which version would you choose?
-</div>`;
+  return questionHtml(n, set, {
+    versionId: currentVersion().id, block, imageBase: IMAGE_BASE,
+    order: state.order, titles: state.titles, legacy, titlePipes,
+  });
 }
 
 // base: everything before q.html in the URL
