@@ -1,5 +1,7 @@
 # survey_formatter
 
+A Python version of the Qualtrics export (no image compiling) is in [survey_formatter_py](../survey_formatter_py/README.md).
+
 Turns the choice sets in `Surveys/` into HTML tables for pasting into Qualtrics. Each option cell is one compiled image (icon plus label), so the pasted HTML only holds the table shape.
 
 ## Use

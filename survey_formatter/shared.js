@@ -1,4 +1,5 @@
 // DOM-free helpers shared by the browser app (app.js) and the Node image compiler (build/compile.mjs)
+// Ported to Python in survey_formatter_py/survey_formatter.py: keep the two in step
 
 export const ICON_BASE = 'https://cdn.jsdelivr.net/gh/TimeWz667/HPRU_DCE100Days@main/Icons/';
 

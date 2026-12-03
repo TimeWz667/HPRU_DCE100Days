@@ -1,0 +1,45 @@
+# survey_formatter_py
+
+Python version of the [Node formatter](../survey_formatter/README.md). It writes the Qualtrics files and question HTML, byte for byte the same as the Node scripts. Python 3.8 or later, standard library only.
+
+It does not compile the cell images (`dist/`); use `npm run compile` in `survey_formatter/` for those.
+
+Run from the repo root.
+
+## Qualtrics import files
+
+```bash
+python survey_formatter_py/export_qualtrics.py --design CHD
+python survey_formatter_py/export_qualtrics.py --design OLD --block 1
+```
+
+Same as `npm run export-qualtrics`: writes `<design>_block<N>.txt` and `<design>_all_blocks.txt` (Advanced Format) to `survey_formatter/qualtrics/`.
+
+| Option | Meaning |
+| --- | --- |
+| `--design` | `CHD` or `OLD` (also `CHD_nocross`, `OLD_nocross`) |
+| `--block N` | Only block N |
+| `--cells text\|image` | `text` (default): icon and label as separate image and text, styled for phones. `image`: compiled PNG cells |
+| `--pipe-titles yes` | Row titles as embedded-data pipes; also writes `<design>_survey_flow_fields.txt` with the fields to set in the Survey Flow |
+| `--base URL` | Image host for `--cells image` (default: jsDelivr, `release` branch) |
+| `--out DIR` | Output folder instead of `survey_formatter/qualtrics/` |
+
+Import in Qualtrics: survey editor > Tools > Import/Export > Import Survey, then choose the `.txt` file.
+
+## One question's HTML
+
+```bash
+python survey_formatter_py/question_html.py --design CHD --block 1 --q 3 > q3.html
+```
+
+Prints the HTML the browser app copies, for pasting into the question's HTML view. Takes `--cells`, `--pipe-titles` and `--base` as above, and `--embed-block yes` to put `${e://Field/block}` in image URLs instead of the block number.
+
+## Files
+
+| File | Contents |
+| --- | --- |
+| `survey_formatter.py` | Port of `survey_formatter/shared.js`: versions, attribute icons, CSV and definition reading, question HTML |
+| `export_qualtrics.py` | Port of `survey_formatter/build/export-qualtrics.mjs` |
+| `question_html.py` | One question's HTML, as the app copies it |
+
+Keep this folder in step with the Node formatter: a change to `shared.js` (styles, icon host, versions, attributes) needs the same change in `survey_formatter.py`. To check they match, export with both and compare the files.
