@@ -1,6 +1,6 @@
 // Write the choice questions as Qualtrics Advanced Format TXT, to import instead of pasting question by question.
-// One file per block plus one with all blocks, in survey_formatter/qualtrics/.
-// Usage: node build/export-qualtrics.mjs --design CHD [--block 1] [--cells text|image] [--pipe-titles yes] [--base <image base URL>]
+// One file per block plus one with all blocks, in out_qualtrics/ at the repo root (or --out <folder>).
+// Usage: node build/export-qualtrics.mjs --design CHD [--block 1] [--cells text|image] [--pipe-titles yes] [--base <image base URL>] [--out <folder>]
 // --cells text (default): icon and label as separate image and text, styled for phones; image: one compiled PNG per cell
 // Import in Qualtrics: survey editor > Tools > Import/Export > Import Survey, choose the .txt file.
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
@@ -9,7 +9,6 @@ import { fileURLToPath } from 'node:url';
 import { VERSIONS, groupByBlock, parseCsv, parseDefs, questionHtml, titleField } from '../shared.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
-const OUT = path.join(ROOT, 'survey_formatter', 'qualtrics');
 // Same image host as the app's copied HTML (jsDelivr serving the release branch)
 const DEFAULT_BASE = 'https://cdn.jsdelivr.net/gh/TimeWz667/HPRU_DCE100Days@release/survey_formatter/dist/';
 
@@ -24,6 +23,7 @@ const imageBase = args.base ?? DEFAULT_BASE;
 const cells = args.cells ?? 'text';
 if (!['text', 'image'].includes(cells)) throw new Error('--cells must be text or image');
 const legacy = cells === 'text';
+const OUT = args.out ? path.resolve(args.out) : path.join(ROOT, 'out_qualtrics');
 
 const { rows } = parseCsv(await readFile(path.join(ROOT, 'Surveys', version.file), 'utf8'));
 const { order, titles } = parseDefs(JSON.parse(await readFile(path.join(ROOT, 'def', version.attrs), 'utf8')), version.attrs);

@@ -1,6 +1,6 @@
 """Write the choice questions as Qualtrics Advanced Format TXT (Python version of build/export-qualtrics.mjs).
 
-One file per block plus one with all blocks, in survey_formatter/qualtrics/.
+One file per block plus one with all blocks, in out_qualtrics/ at the repo root (or --out <folder>).
 Usage: python survey_formatter_py/export_qualtrics.py --design CHD [--block 1] [--cells text|image]
                                                       [--pipe-titles yes] [--base <image base URL>] [--out <folder>]
 --cells text (default): icon and label as separate image and text, styled for phones; image: one compiled PNG per cell
@@ -46,7 +46,7 @@ def main(argv):
     cells = args.get('cells') or 'text'
     if cells not in ('text', 'image'):
         raise SystemExit('--cells must be text or image')
-    out = Path(args['out']).resolve() if args.get('out') else ROOT / 'survey_formatter' / 'qualtrics'
+    out = Path(args['out']).resolve() if args.get('out') else ROOT / 'out_qualtrics'
 
     rows, order, titles = load_design(version)
     blocks = group_by_block(rows)

@@ -13,7 +13,7 @@ python survey_formatter_py/export_qualtrics.py --design CHD
 python survey_formatter_py/export_qualtrics.py --design OLD --block 1
 ```
 
-Same as `npm run export-qualtrics`: writes `<design>_block<N>.txt` and `<design>_all_blocks.txt` (Advanced Format) to `survey_formatter/qualtrics/`.
+Same as `npm run export-qualtrics`: writes `<design>_block<N>.txt` and `<design>_all_blocks.txt` (Advanced Format) to `out_qualtrics/` at the repo root.
 
 | Option | Meaning |
 | --- | --- |
@@ -22,7 +22,7 @@ Same as `npm run export-qualtrics`: writes `<design>_block<N>.txt` and `<design>
 | `--cells text\|image` | `text` (default): icon and label as separate image and text, styled for phones. `image`: compiled PNG cells |
 | `--pipe-titles yes` | Row titles as embedded-data pipes; also writes `<design>_survey_flow_fields.txt` with the fields to set in the Survey Flow |
 | `--base URL` | Image host for `--cells image` (default: jsDelivr, `release` branch) |
-| `--out DIR` | Output folder instead of `survey_formatter/qualtrics/` |
+| `--out DIR` | Output folder instead of `out_qualtrics/` |
 
 Import in Qualtrics: survey editor > Tools > Import/Export > Import Survey, then choose the `.txt` file.
 
