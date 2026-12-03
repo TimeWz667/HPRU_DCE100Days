@@ -13,7 +13,7 @@ python survey_formatter_py/export_qualtrics.py --design CHD
 python survey_formatter_py/export_qualtrics.py --design OLD --block 1
 ```
 
-Same as `npm run export-qualtrics`: writes `<design>_block<N>_<stamp>.txt` and `<design>_all_blocks_<stamp>.txt` (Advanced Format) to `out_qualtrics/` at the repo root. Each run adds a stamp `<yyyymmdd>T<hhmmss>_<seq>` (local time, then a run number that counts up in the output folder) to every file name, e.g. `CHD_block1_20261203T142530_001.txt`, and writes `meta_<stamp>.txt` with the settings (design, blocks, cells, pipe titles, image and icon hosts), the source files with their MD5, the git commit, and the list of output files. Node and Python runs share the run number when they write to the same folder; apart from the stamp, the `created` and `tool` lines, their files are identical.
+Same as `npm run export-qualtrics`: writes `<design>_block<N>_<stamp>.txt` and `<design>_all_blocks_<stamp>.txt` (Advanced Format) to `out_qualtrics/` at the repo root. Each run adds an 8-character stamp `<MMDD>_<NNN>` (local date, then that day's run number in the output folder) to every file name, e.g. `CHD_block1_1203_001.txt`, and writes `meta_<stamp>.txt` with the full date and time, the settings (design, blocks, cells, pipe titles, image and icon hosts), the source files with their MD5, the git commit, and the list of output files. Node and Python runs share the run number when they write to the same folder; apart from the stamp, the `created` and `tool` lines, their files are identical.
 
 | Option | Meaning |
 | --- | --- |

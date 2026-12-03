@@ -1,8 +1,8 @@
 """Write the choice questions as Qualtrics Advanced Format TXT (Python version of build/export-qualtrics.mjs).
 
 One file per block plus one with all blocks, in out_qualtrics/ at the repo root (or --out <folder>).
-Each run is stamped <yyyymmdd>T<hhmmss>_<seq> (local time; seq counts runs in the output folder), so
-file names are e.g. CHD_block1_20261203T142530_001.txt, and meta_<stamp>.txt records the settings and sources.
+Each run is stamped <MMDD>_<NNN> (local date, then that day's run number in the output folder), so
+file names are e.g. CHD_block1_1203_001.txt, and meta_<stamp>.txt records the settings and sources.
 Usage: python survey_formatter_py/export_qualtrics.py --design CHD [--block 1] [--cells text|image]
                                                       [--pipe-titles yes] [--base <image base URL>] [--out <folder>]
 --cells text (default): icon and label as separate image and text, styled for phones; image: one compiled PNG per cell
@@ -20,7 +20,6 @@ from pathlib import Path
 from survey_formatter import (ICON_BASE, IMAGE_BASE, ROOT, find_version, group_by_block, parse_args, parse_csv,
                               parse_defs, question_html, title_field, truthy)
 
-META = re.compile(r'^meta_\d{8}T\d{6}_(\d{3,})\.txt$')
 
 
 def one_line(html):
@@ -77,8 +76,12 @@ def main(argv):
     now = datetime.now().astimezone()
     created = now.isoformat(timespec='seconds')
     out.mkdir(parents=True, exist_ok=True)
-    seqs = [int(m.group(1)) for m in (META.match(p.name) for p in out.iterdir()) if m]
-    stamp = f"{now:%Y%m%dT%H%M%S}_{max(seqs, default=0) + 1:03d}"
+    day = f'{now:%m%d}'
+    meta_re = re.compile(rf'^meta_{day}_(\d{{3}})\.txt$')
+    seq = max((int(m.group(1)) for m in (meta_re.match(p.name) for p in out.iterdir()) if m), default=0) + 1
+    if seq > 999:
+        raise SystemExit(f'Over 999 runs on {day} in {out}')
+    stamp = f'{day}_{seq:03d}'
 
     written = []
 

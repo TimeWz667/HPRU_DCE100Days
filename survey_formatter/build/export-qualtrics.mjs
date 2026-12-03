@@ -1,7 +1,7 @@
 // Write the choice questions as Qualtrics Advanced Format TXT, to import instead of pasting question by question.
 // One file per block plus one with all blocks, in out_qualtrics/ at the repo root (or --out <folder>).
-// Each run is stamped <yyyymmdd>T<hhmmss>_<seq> (local time; seq counts runs in the output folder), so
-// file names are e.g. CHD_block1_20261203T142530_001.txt, and meta_<stamp>.txt records the settings and sources.
+// Each run is stamped <MMDD>_<NNN> (local date, then that day's run number in the output folder), so
+// file names are e.g. CHD_block1_1203_001.txt, and meta_<stamp>.txt records the settings and sources.
 // Usage: node build/export-qualtrics.mjs --design CHD [--block 1] [--cells text|image] [--pipe-titles yes] [--base <image base URL>] [--out <folder>]
 // --cells text (default): icon and label as separate image and text, styled for phones; image: one compiled PNG per cell
 // Import in Qualtrics: survey editor > Tools > Import/Export > Import Survey, choose the .txt file.
@@ -64,11 +64,13 @@ const now = new Date();
 const offset = -now.getTimezoneOffset();
 const created = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}T${pad(now.getHours())}:${pad(now.getMinutes())}:${pad(now.getSeconds())}`
   + `${offset < 0 ? '-' : '+'}${pad(Math.floor(Math.abs(offset) / 60))}:${pad(Math.abs(offset) % 60)}`;
-const META = /^meta_\d{8}T\d{6}_(\d{3,})\.txt$/;
+const day = created.slice(5, 7) + created.slice(8, 10);
+const META = new RegExp(`^meta_${day}_(\\d{3})\\.txt$`);
 
 await mkdir(OUT, { recursive: true });
 const seq = 1 + Math.max(0, ...(await readdir(OUT)).map(f => f.match(META)).filter(Boolean).map(m => Number(m[1])));
-const stamp = `${created.slice(0, 10).replace(/-/g, '')}T${created.slice(11, 19).replace(/:/g, '')}_${pad(seq, 3)}`;
+if (seq > 999) throw new Error(`Over 999 runs on ${day} in ${OUT}`);
+const stamp = `${day}_${pad(seq, 3)}`;
 
 const written = [];
 async function write(name, text) {
