@@ -1,6 +1,6 @@
 // Renders one choice question from the URL: q.html?design=CHD&block=3&q=7
 // Data comes from the same site (../Surveys, ../def, ../Icons), so editing those files on GitHub changes the question.
-import { ATTRIBUTES, VERSIONS, groupByBlock, parseCsv } from './shared.js';
+import { ATTRIBUTES, VERSIONS, groupByBlock, parseCsv, parseDefs } from './shared.js';
 
 const root = document.getElementById('question');
 
@@ -36,7 +36,7 @@ async function render() {
   if (!version) throw new Error(`Unknown design "${params.get('design')}"`);
 
   const [csv, def] = await Promise.all([fetchOk(`../Surveys/${version.file}`), fetchOk(`../def/${version.attrs}`)]);
-  const order = (await def.json()).map(a => a.name_short);
+  const { order, titles } = parseDefs(await def.json(), version.attrs);
   const set = groupByBlock(parseCsv(await csv.text()).rows)[block]?.[n - 1];
   if (!set) throw new Error(`No question ${n} in block ${block} of ${version.id}`);
 
@@ -45,7 +45,7 @@ async function render() {
     h('table', {},
       h('thead', {}, h('tr', {}, h('th', {}, 'Attribute'), h('th', {}, 'Version 1'), h('th', {}, 'Version 2'))),
       h('tbody', {}, ...order.map(key => h('tr', {},
-        h('td', {}, ATTRIBUTES[key].title),
+        h('td', {}, titles[key]),
         cell(key, set.alt1),
         cell(key, set.alt2))))),
     h('p', {}, 'Which version would you choose?'));

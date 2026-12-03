@@ -38,12 +38,15 @@ To release a design version for analysis, tag it (for example `design-pilot-v1`)
 | `Icons/` | Attribute icons |
 | `.claude/skills/` | Claude Code skills: `read-design` (read and check the design) and `compose-survey-form` (build Qualtrics questions) |
 | `survey_formatter/` | Builds the Qualtrics tables and images; see its [README](survey_formatter/README.md) and [HOSTING.md](survey_formatter/HOSTING.md) |
+| `survey_formatter_py/` | Python version of the Qualtrics export and question HTML (same output, no image compiling); see its [README](survey_formatter_py/README.md) |
 
-Live survey links use this repo's name (jsDelivr on the `release` branch, raw GitHub and GitHub Pages). Do not rename the repo or rewrite its history.
+Live survey links use this repo's name (jsDelivr on the `release` branch for images and on `main` for icons, and GitHub Pages). Do not rename the repo or rewrite its history.
 
 ## Attribute template
 
-`def/attributes_template.json` is the reference format for attribute definitions. It is not used by any active survey version. Copy it to start a new `def/attributes_<version>.json`, then keep only the attributes that version shows, in display order. Fields are described in the `read-design` skill. The pre-pilot script `Scripts/1_1_choiceset_design_pilot.R` still reads it.
+`def/attributes_template.json` is the reference format for attribute definitions. It is not used by any active survey version. Copy it to start a new `def/attributes_<version>.json`, then keep only the attributes that version shows, in display order. Fields are described in the `read-design` skill.
+
+Every attribute needs `name_display`: it is the row title in the survey form and the start of each image's alt text. Use short words that wrap well on a phone, e.g. `Hospital admissions`, not `Hospitalisation per day`. `name` is the full descriptive name and is not shown. The pre-pilot script `Scripts/1_1_choiceset_design_pilot.R` still reads it.
 
 ## Study stage
 

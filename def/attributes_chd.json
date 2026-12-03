@@ -2,7 +2,7 @@
   {
     "name": "Public health measures",
     "name_short": "PHSM",
-    "name_display": "Measure",
+    "name_display": "Measures",
     "levels": [
       {"value": 0, "text": "Basic measures"},
       {"value": 1, "text": "Reduced social contact"},
@@ -12,7 +12,7 @@
   {
     "name": "Duration of measures",
     "name_short": "DURATION",
-    "name_display": "Duration of measure",
+    "name_display": "Duration of measures",
     "levels": [
       {"value": 3, "text": "3 months"},
       {"value": 6, "text": "6 months"},
@@ -22,6 +22,7 @@
   {
     "name": "Family infection risk in the next 12 months",
     "name_short": "INFECTION",
+    "name_display": "Infection (anyone in your household)",
     "levels": [
       {"value": 25, "text": "25% risk"},
       {"value": 50, "text": "50% risk"},
@@ -31,6 +32,7 @@
   {
     "name": "Hospitalisation per day",
     "name_short": "HOSP",
+    "name_display": "Hospital admissions (per day)",
     "levels": [
       {"value": 50, "text": "50 admissions"},
       {"value": 100, "text": "100 admissions"},
@@ -40,6 +42,7 @@
   {
     "name": "Long term education impact",
     "name_short": "EDUCATION",
+    "name_display": "Education",
     "levels": [
       {"value": 5, "text": "5 in 25 fall behind"},
       {"value": 10, "text": "10 in 25 fall behind"}
@@ -48,6 +51,7 @@
   {
     "name": "Vaccine availability",
     "name_short": "VACCINE",
+    "name_display": "Vaccine",
     "levels": [
       {"value": 0, "text": "Not available"},
       {"value": 1, "text": "Probably available"}

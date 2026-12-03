@@ -6,7 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { GlobalFonts, createCanvas, loadImage } from '@napi-rs/canvas';
 import sharp from 'sharp';
-import { ACTIVE_VERSIONS, ATTRIBUTES, altText, groupByBlock, imagePath, parseCsv } from '../shared.js';
+import { ACTIVE_VERSIONS, ATTRIBUTES, altText, groupByBlock, imagePath, parseCsv, parseDefs } from '../shared.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const OUT = path.join(ROOT, 'survey_formatter', 'dist');
@@ -39,8 +39,8 @@ const args = Object.fromEntries(process.argv.slice(2).reduce((acc, a, i, all) =>
 
 async function loadDesign(version) {
   const { rows } = parseCsv(await readFile(path.join(ROOT, 'Surveys', version.file), 'utf8'));
-  const order = JSON.parse(await readFile(path.join(ROOT, 'def', version.attrs), 'utf8')).map(a => a.name_short);
-  return { rows, order };
+  const { order, titles } = parseDefs(JSON.parse(await readFile(path.join(ROOT, 'def', version.attrs), 'utf8')), version.attrs);
+  return { rows, order, titles };
 }
 
 // Icon size is fixed from the longest label across every design, so icons stay the same size everywhere
@@ -127,7 +127,7 @@ let count = 0, bytes = 0;
 
 for (const version of ACTIVE_VERSIONS) {
   if (args.design && args.design !== version.id) continue;
-  const { rows, order } = await loadDesign(version);
+  const { rows, order, titles } = await loadDesign(version);
   const blocks = groupByBlock(rows);
 
   for (const [block, sets] of Object.entries(blocks)) {
@@ -145,7 +145,7 @@ for (const version of ACTIVE_VERSIONS) {
           const png = await drawCell(row[key], iconFile, TRIM.has(key));
           await mkdir(path.dirname(path.join(OUT, rel)), { recursive: true });
           await writeFile(path.join(OUT, rel), png);
-          manifest[rel] = { alt: altText(key, row[key]), label: row[key], set: row.Set, icon: iconFile && path.basename(iconFile) };
+          manifest[rel] = { alt: altText(titles[key], row[key]), label: row[key], set: row.Set, icon: iconFile && path.basename(iconFile) };
           count++; bytes += png.length;
         }
       }

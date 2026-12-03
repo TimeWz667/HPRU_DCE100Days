@@ -6,19 +6,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b1/q01/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set5",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b1/q01/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set5",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b1/q01/a1_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set5",
   "icon": "Attr_Hosp_100.png"
@@ -42,19 +42,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b1/q01/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set5",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b1/q01/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set5",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b1/q01/a2_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set5",
   "icon": "Attr_Hosp_50.png"
@@ -78,19 +78,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b1/q02/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set6",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b1/q02/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set6",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b1/q02/a1_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set6",
   "icon": "Attr_Hosp_150.png"
@@ -114,19 +114,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b1/q02/a2_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set6",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b1/q02/a2_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set6",
   "icon": "Attr_Infection_90.png"
  },
  "CHD/b1/q02/a2_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set6",
   "icon": "Attr_Hosp_100.png"
@@ -150,19 +150,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b1/q03/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set7",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b1/q03/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set7",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b1/q03/a1_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set7",
   "icon": "Attr_Hosp_150.png"
@@ -186,19 +186,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b1/q03/a2_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set7",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b1/q03/a2_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set7",
   "icon": "Attr_Infection_90.png"
  },
  "CHD/b1/q03/a2_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set7",
   "icon": "Attr_Hosp_100.png"
@@ -222,19 +222,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b1/q04/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set12",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b1/q04/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set12",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b1/q04/a1_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set12",
   "icon": "Attr_Hosp_50.png"
@@ -258,19 +258,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b1/q04/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set12",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b1/q04/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set12",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b1/q04/a2_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set12",
   "icon": "Attr_Hosp_100.png"
@@ -294,19 +294,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b1/q05/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set18",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b1/q05/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set18",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b1/q05/a1_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set18",
   "icon": "Attr_Hosp_100.png"
@@ -330,19 +330,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b1/q05/a2_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set18",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b1/q05/a2_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set18",
   "icon": "Attr_Infection_90.png"
  },
  "CHD/b1/q05/a2_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set18",
   "icon": "Attr_Hosp_100.png"
@@ -366,19 +366,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b1/q06/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set28",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b1/q06/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set28",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b1/q06/a1_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set28",
   "icon": "Attr_Hosp_100.png"
@@ -402,19 +402,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b1/q06/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set28",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b1/q06/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set28",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b1/q06/a2_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set28",
   "icon": "Attr_Hosp_50.png"
@@ -438,19 +438,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b1/q07/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set29",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b1/q07/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set29",
   "icon": "Attr_Infection_90.png"
  },
  "CHD/b1/q07/a1_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set29",
   "icon": "Attr_Hosp_100.png"
@@ -474,19 +474,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b1/q07/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set29",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b1/q07/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set29",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b1/q07/a2_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set29",
   "icon": "Attr_Hosp_150.png"
@@ -510,19 +510,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b1/q08/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set32",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b1/q08/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set32",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b1/q08/a1_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set32",
   "icon": "Attr_Hosp_100.png"
@@ -546,19 +546,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b1/q08/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set32",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b1/q08/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set32",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b1/q08/a2_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set32",
   "icon": "Attr_Hosp_150.png"
@@ -582,19 +582,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b1/q09/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set45",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b1/q09/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set45",
   "icon": "Attr_Infection_90.png"
  },
  "CHD/b1/q09/a1_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set45",
   "icon": "Attr_Hosp_100.png"
@@ -618,19 +618,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b1/q09/a2_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set45",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b1/q09/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set45",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b1/q09/a2_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set45",
   "icon": "Attr_Hosp_50.png"
@@ -654,19 +654,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b1/q10/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set46",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b1/q10/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set46",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b1/q10/a1_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set46",
   "icon": "Attr_Hosp_50.png"
@@ -690,19 +690,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b1/q10/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set46",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b1/q10/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set46",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b1/q10/a2_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set46",
   "icon": "Attr_Hosp_150.png"
@@ -726,19 +726,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b1/q11/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set47",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b1/q11/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set47",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b1/q11/a1_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set47",
   "icon": "Attr_Hosp_50.png"
@@ -762,19 +762,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b1/q11/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set47",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b1/q11/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set47",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b1/q11/a2_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set47",
   "icon": "Attr_Hosp_100.png"
@@ -798,19 +798,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b1/q12/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set48",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b1/q12/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set48",
   "icon": "Attr_Infection_90.png"
  },
  "CHD/b1/q12/a1_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set48",
   "icon": "Attr_Hosp_150.png"
@@ -834,19 +834,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b1/q12/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set48",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b1/q12/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set48",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b1/q12/a2_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set48",
   "icon": "Attr_Hosp_50.png"
@@ -870,19 +870,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b2/q01/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set8",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b2/q01/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set8",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b2/q01/a1_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set8",
   "icon": "Attr_Hosp_50.png"
@@ -906,19 +906,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b2/q01/a2_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set8",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b2/q01/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set8",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b2/q01/a2_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set8",
   "icon": "Attr_Hosp_100.png"
@@ -942,19 +942,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b2/q02/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set10",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b2/q02/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set10",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b2/q02/a1_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set10",
   "icon": "Attr_Hosp_100.png"
@@ -978,19 +978,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b2/q02/a2_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set10",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b2/q02/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set10",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b2/q02/a2_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set10",
   "icon": "Attr_Hosp_50.png"
@@ -1014,19 +1014,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b2/q03/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set14",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b2/q03/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set14",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b2/q03/a1_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set14",
   "icon": "Attr_Hosp_150.png"
@@ -1050,19 +1050,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b2/q03/a2_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set14",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b2/q03/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set14",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b2/q03/a2_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set14",
   "icon": "Attr_Hosp_50.png"
@@ -1086,19 +1086,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b2/q04/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set17",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b2/q04/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set17",
   "icon": "Attr_Infection_90.png"
  },
  "CHD/b2/q04/a1_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set17",
   "icon": "Attr_Hosp_100.png"
@@ -1122,19 +1122,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b2/q04/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set17",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b2/q04/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set17",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b2/q04/a2_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set17",
   "icon": "Attr_Hosp_150.png"
@@ -1158,19 +1158,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b2/q05/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set19",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b2/q05/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set19",
   "icon": "Attr_Infection_90.png"
  },
  "CHD/b2/q05/a1_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set19",
   "icon": "Attr_Hosp_150.png"
@@ -1194,19 +1194,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b2/q05/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set19",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b2/q05/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set19",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b2/q05/a2_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set19",
   "icon": "Attr_Hosp_50.png"
@@ -1230,19 +1230,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b2/q06/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set24",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b2/q06/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set24",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b2/q06/a1_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set24",
   "icon": "Attr_Hosp_150.png"
@@ -1266,19 +1266,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b2/q06/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set24",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b2/q06/a2_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set24",
   "icon": "Attr_Infection_90.png"
  },
  "CHD/b2/q06/a2_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set24",
   "icon": "Attr_Hosp_100.png"
@@ -1302,19 +1302,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b2/q07/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set25",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b2/q07/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set25",
   "icon": "Attr_Infection_90.png"
  },
  "CHD/b2/q07/a1_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set25",
   "icon": "Attr_Hosp_150.png"
@@ -1338,19 +1338,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b2/q07/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set25",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b2/q07/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set25",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b2/q07/a2_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set25",
   "icon": "Attr_Hosp_100.png"
@@ -1374,19 +1374,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b2/q08/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set26",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b2/q08/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set26",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b2/q08/a1_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set26",
   "icon": "Attr_Hosp_50.png"
@@ -1410,19 +1410,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b2/q08/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set26",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b2/q08/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set26",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b2/q08/a2_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set26",
   "icon": "Attr_Hosp_100.png"
@@ -1446,19 +1446,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b2/q09/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set27",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b2/q09/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set27",
   "icon": "Attr_Infection_90.png"
  },
  "CHD/b2/q09/a1_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set27",
   "icon": "Attr_Hosp_100.png"
@@ -1482,19 +1482,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b2/q09/a2_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set27",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b2/q09/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set27",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b2/q09/a2_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set27",
   "icon": "Attr_Hosp_150.png"
@@ -1518,19 +1518,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b2/q10/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set30",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b2/q10/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set30",
   "icon": "Attr_Infection_90.png"
  },
  "CHD/b2/q10/a1_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set30",
   "icon": "Attr_Hosp_150.png"
@@ -1554,19 +1554,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b2/q10/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set30",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b2/q10/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set30",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b2/q10/a2_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set30",
   "icon": "Attr_Hosp_50.png"
@@ -1590,19 +1590,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b2/q11/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set37",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b2/q11/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set37",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b2/q11/a1_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set37",
   "icon": "Attr_Hosp_100.png"
@@ -1626,19 +1626,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b2/q11/a2_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set37",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b2/q11/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set37",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b2/q11/a2_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set37",
   "icon": "Attr_Hosp_50.png"
@@ -1662,19 +1662,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b2/q12/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set42",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b2/q12/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set42",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b2/q12/a1_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set42",
   "icon": "Attr_Hosp_100.png"
@@ -1698,19 +1698,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b2/q12/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set42",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b2/q12/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set42",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b2/q12/a2_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set42",
   "icon": "Attr_Hosp_100.png"
@@ -1734,19 +1734,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b3/q01/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set1",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b3/q01/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set1",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b3/q01/a1_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set1",
   "icon": "Attr_Hosp_150.png"
@@ -1770,19 +1770,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b3/q01/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set1",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b3/q01/a2_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set1",
   "icon": "Attr_Infection_90.png"
  },
  "CHD/b3/q01/a2_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set1",
   "icon": "Attr_Hosp_100.png"
@@ -1806,19 +1806,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b3/q02/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set2",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b3/q02/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set2",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b3/q02/a1_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set2",
   "icon": "Attr_Hosp_100.png"
@@ -1842,19 +1842,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b3/q02/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set2",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b3/q02/a2_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set2",
   "icon": "Attr_Infection_90.png"
  },
  "CHD/b3/q02/a2_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set2",
   "icon": "Attr_Hosp_50.png"
@@ -1878,19 +1878,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b3/q03/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set4",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b3/q03/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set4",
   "icon": "Attr_Infection_90.png"
  },
  "CHD/b3/q03/a1_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set4",
   "icon": "Attr_Hosp_150.png"
@@ -1914,19 +1914,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b3/q03/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set4",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b3/q03/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set4",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b3/q03/a2_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set4",
   "icon": "Attr_Hosp_100.png"
@@ -1950,19 +1950,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b3/q04/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set13",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b3/q04/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set13",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b3/q04/a1_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set13",
   "icon": "Attr_Hosp_100.png"
@@ -1986,19 +1986,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b3/q04/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set13",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b3/q04/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set13",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b3/q04/a2_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set13",
   "icon": "Attr_Hosp_100.png"
@@ -2022,19 +2022,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b3/q05/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set16",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b3/q05/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set16",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b3/q05/a1_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set16",
   "icon": "Attr_Hosp_100.png"
@@ -2058,19 +2058,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b3/q05/a2_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set16",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b3/q05/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set16",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b3/q05/a2_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set16",
   "icon": "Attr_Hosp_50.png"
@@ -2094,19 +2094,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b3/q06/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set21",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b3/q06/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set21",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b3/q06/a1_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set21",
   "icon": "Attr_Hosp_50.png"
@@ -2130,19 +2130,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b3/q06/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set21",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b3/q06/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set21",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b3/q06/a2_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set21",
   "icon": "Attr_Hosp_150.png"
@@ -2166,19 +2166,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b3/q07/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set22",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b3/q07/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set22",
   "icon": "Attr_Infection_90.png"
  },
  "CHD/b3/q07/a1_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set22",
   "icon": "Attr_Hosp_50.png"
@@ -2202,19 +2202,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b3/q07/a2_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set22",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b3/q07/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set22",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b3/q07/a2_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set22",
   "icon": "Attr_Hosp_150.png"
@@ -2238,19 +2238,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b3/q08/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set31",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b3/q08/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set31",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b3/q08/a1_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set31",
   "icon": "Attr_Hosp_50.png"
@@ -2274,19 +2274,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b3/q08/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set31",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b3/q08/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set31",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b3/q08/a2_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set31",
   "icon": "Attr_Hosp_100.png"
@@ -2310,19 +2310,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b3/q09/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set35",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b3/q09/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set35",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b3/q09/a1_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set35",
   "icon": "Attr_Hosp_50.png"
@@ -2346,19 +2346,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b3/q09/a2_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set35",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b3/q09/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set35",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b3/q09/a2_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set35",
   "icon": "Attr_Hosp_100.png"
@@ -2382,19 +2382,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b3/q10/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set38",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b3/q10/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set38",
   "icon": "Attr_Infection_90.png"
  },
  "CHD/b3/q10/a1_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set38",
   "icon": "Attr_Hosp_150.png"
@@ -2418,19 +2418,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b3/q10/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set38",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b3/q10/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set38",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b3/q10/a2_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set38",
   "icon": "Attr_Hosp_50.png"
@@ -2454,19 +2454,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b3/q11/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set39",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b3/q11/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set39",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b3/q11/a1_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set39",
   "icon": "Attr_Hosp_150.png"
@@ -2490,19 +2490,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b3/q11/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set39",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b3/q11/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set39",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b3/q11/a2_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set39",
   "icon": "Attr_Hosp_100.png"
@@ -2526,19 +2526,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b3/q12/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set43",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b3/q12/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set43",
   "icon": "Attr_Infection_90.png"
  },
  "CHD/b3/q12/a1_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set43",
   "icon": "Attr_Hosp_150.png"
@@ -2562,19 +2562,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b3/q12/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set43",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b3/q12/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set43",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b3/q12/a2_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set43",
   "icon": "Attr_Hosp_100.png"
@@ -2598,19 +2598,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b4/q01/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set3",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b4/q01/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set3",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b4/q01/a1_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set3",
   "icon": "Attr_Hosp_100.png"
@@ -2634,19 +2634,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b4/q01/a2_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set3",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b4/q01/a2_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set3",
   "icon": "Attr_Infection_90.png"
  },
  "CHD/b4/q01/a2_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set3",
   "icon": "Attr_Hosp_150.png"
@@ -2670,19 +2670,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b4/q02/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set9",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b4/q02/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set9",
   "icon": "Attr_Infection_90.png"
  },
  "CHD/b4/q02/a1_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set9",
   "icon": "Attr_Hosp_50.png"
@@ -2706,19 +2706,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b4/q02/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set9",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b4/q02/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set9",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b4/q02/a2_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set9",
   "icon": "Attr_Hosp_100.png"
@@ -2742,19 +2742,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b4/q03/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set11",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b4/q03/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set11",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b4/q03/a1_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set11",
   "icon": "Attr_Hosp_100.png"
@@ -2778,19 +2778,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b4/q03/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set11",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b4/q03/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set11",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b4/q03/a2_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set11",
   "icon": "Attr_Hosp_50.png"
@@ -2814,19 +2814,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b4/q04/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set15",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b4/q04/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set15",
   "icon": "Attr_Infection_90.png"
  },
  "CHD/b4/q04/a1_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set15",
   "icon": "Attr_Hosp_150.png"
@@ -2850,19 +2850,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b4/q04/a2_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set15",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b4/q04/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set15",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b4/q04/a2_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set15",
   "icon": "Attr_Hosp_100.png"
@@ -2886,19 +2886,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b4/q05/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set20",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b4/q05/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set20",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b4/q05/a1_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set20",
   "icon": "Attr_Hosp_100.png"
@@ -2922,19 +2922,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b4/q05/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set20",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b4/q05/a2_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set20",
   "icon": "Attr_Infection_90.png"
  },
  "CHD/b4/q05/a2_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set20",
   "icon": "Attr_Hosp_150.png"
@@ -2958,19 +2958,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b4/q06/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set23",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b4/q06/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set23",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b4/q06/a1_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set23",
   "icon": "Attr_Hosp_50.png"
@@ -2994,19 +2994,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b4/q06/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set23",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b4/q06/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set23",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b4/q06/a2_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set23",
   "icon": "Attr_Hosp_150.png"
@@ -3030,19 +3030,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b4/q07/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set33",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b4/q07/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set33",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b4/q07/a1_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set33",
   "icon": "Attr_Hosp_100.png"
@@ -3066,19 +3066,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b4/q07/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set33",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b4/q07/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set33",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b4/q07/a2_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set33",
   "icon": "Attr_Hosp_50.png"
@@ -3102,19 +3102,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b4/q08/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set34",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b4/q08/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set34",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b4/q08/a1_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set34",
   "icon": "Attr_Hosp_150.png"
@@ -3138,19 +3138,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b4/q08/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set34",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b4/q08/a2_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set34",
   "icon": "Attr_Infection_90.png"
  },
  "CHD/b4/q08/a2_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set34",
   "icon": "Attr_Hosp_50.png"
@@ -3174,19 +3174,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b4/q09/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set36",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b4/q09/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set36",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b4/q09/a1_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set36",
   "icon": "Attr_Hosp_100.png"
@@ -3210,19 +3210,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b4/q09/a2_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set36",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b4/q09/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set36",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b4/q09/a2_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set36",
   "icon": "Attr_Hosp_50.png"
@@ -3246,19 +3246,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b4/q10/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set40",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b4/q10/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set40",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b4/q10/a1_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set40",
   "icon": "Attr_Hosp_100.png"
@@ -3282,19 +3282,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b4/q10/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set40",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b4/q10/a2_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set40",
   "icon": "Attr_Infection_90.png"
  },
  "CHD/b4/q10/a2_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set40",
   "icon": "Attr_Hosp_100.png"
@@ -3318,19 +3318,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b4/q11/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set41",
   "icon": "Attr_Duration_3.png"
  },
  "CHD/b4/q11/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set41",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b4/q11/a1_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set41",
   "icon": "Attr_Hosp_50.png"
@@ -3354,19 +3354,19 @@
   "icon": "Attr_PHSM_2.png"
  },
  "CHD/b4/q11/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set41",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b4/q11/a2_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set41",
   "icon": "Attr_Infection_90.png"
  },
  "CHD/b4/q11/a2_HOSP.png": {
-  "alt": "Hospital admissions: 150 admissions",
+  "alt": "Hospital admissions (per day): 150 admissions",
   "label": "150 admissions",
   "set": "set41",
   "icon": "Attr_Hosp_150.png"
@@ -3390,19 +3390,19 @@
   "icon": "Attr_PHSM_1.png"
  },
  "CHD/b4/q12/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set44",
   "icon": "Attr_Duration_9.png"
  },
  "CHD/b4/q12/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set44",
   "icon": "Attr_Infection_25.png"
  },
  "CHD/b4/q12/a1_HOSP.png": {
-  "alt": "Hospital admissions: 50 admissions",
+  "alt": "Hospital admissions (per day): 50 admissions",
   "label": "50 admissions",
   "set": "set44",
   "icon": "Attr_Hosp_50.png"
@@ -3426,19 +3426,19 @@
   "icon": "Attr_PHSM_0.png"
  },
  "CHD/b4/q12/a2_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set44",
   "icon": "Attr_Duration_6.png"
  },
  "CHD/b4/q12/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set44",
   "icon": "Attr_Infection_50.png"
  },
  "CHD/b4/q12/a2_HOSP.png": {
-  "alt": "Hospital admissions: 100 admissions",
+  "alt": "Hospital admissions (per day): 100 admissions",
   "label": "100 admissions",
   "set": "set44",
   "icon": "Attr_Hosp_100.png"
@@ -3462,25 +3462,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b1/q01/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set4",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b1/q01/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set4",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b1/q01/a1_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set4",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b1/q01/a1_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set4",
   "icon": "Attr_Finances_1.png"
@@ -3498,25 +3498,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b1/q01/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set4",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b1/q01/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set4",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b1/q01/a2_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set4",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b1/q01/a2_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set4",
   "icon": "Attr_Finances_0.png"
@@ -3534,25 +3534,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b1/q02/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set5",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b1/q02/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set5",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b1/q02/a1_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set5",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b1/q02/a1_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set5",
   "icon": "Attr_Finances_1.png"
@@ -3570,25 +3570,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b1/q02/a2_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set5",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b1/q02/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set5",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b1/q02/a2_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set5",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b1/q02/a2_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set5",
   "icon": "Attr_Finances_2.png"
@@ -3606,25 +3606,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b1/q03/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set7",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b1/q03/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set7",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b1/q03/a1_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set7",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b1/q03/a1_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set7",
   "icon": "Attr_Finances_0.png"
@@ -3642,25 +3642,25 @@
   "icon": "Attr_PHSM_2.png"
  },
  "OLD/b1/q03/a2_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set7",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b1/q03/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set7",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b1/q03/a2_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set7",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b1/q03/a2_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set7",
   "icon": "Attr_Finances_1.png"
@@ -3678,25 +3678,25 @@
   "icon": "Attr_PHSM_2.png"
  },
  "OLD/b1/q04/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set16",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b1/q04/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set16",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b1/q04/a1_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set16",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b1/q04/a1_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set16",
   "icon": "Attr_Finances_2.png"
@@ -3714,25 +3714,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b1/q04/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set16",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b1/q04/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set16",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b1/q04/a2_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set16",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b1/q04/a2_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set16",
   "icon": "Attr_Finances_1.png"
@@ -3750,25 +3750,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b1/q05/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set18",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b1/q05/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set18",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b1/q05/a1_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set18",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b1/q05/a1_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set18",
   "icon": "Attr_Finances_0.png"
@@ -3786,25 +3786,25 @@
   "icon": "Attr_PHSM_2.png"
  },
  "OLD/b1/q05/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set18",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b1/q05/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set18",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b1/q05/a2_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set18",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b1/q05/a2_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set18",
   "icon": "Attr_Finances_2.png"
@@ -3822,25 +3822,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b1/q06/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set19",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b1/q06/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set19",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b1/q06/a1_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set19",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b1/q06/a1_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set19",
   "icon": "Attr_Finances_0.png"
@@ -3858,25 +3858,25 @@
   "icon": "Attr_PHSM_2.png"
  },
  "OLD/b1/q06/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set19",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b1/q06/a2_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set19",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b1/q06/a2_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set19",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b1/q06/a2_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set19",
   "icon": "Attr_Finances_2.png"
@@ -3894,25 +3894,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b1/q07/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set29",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b1/q07/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set29",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b1/q07/a1_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set29",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b1/q07/a1_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set29",
   "icon": "Attr_Finances_0.png"
@@ -3930,25 +3930,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b1/q07/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set29",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b1/q07/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set29",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b1/q07/a2_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set29",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b1/q07/a2_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set29",
   "icon": "Attr_Finances_1.png"
@@ -3966,25 +3966,25 @@
   "icon": "Attr_PHSM_2.png"
  },
  "OLD/b1/q08/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set33",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b1/q08/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set33",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b1/q08/a1_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set33",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b1/q08/a1_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set33",
   "icon": "Attr_Finances_0.png"
@@ -4002,25 +4002,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b1/q08/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set33",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b1/q08/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set33",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b1/q08/a2_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set33",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b1/q08/a2_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set33",
   "icon": "Attr_Finances_1.png"
@@ -4038,25 +4038,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b1/q09/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set34",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b1/q09/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set34",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b1/q09/a1_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set34",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b1/q09/a1_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set34",
   "icon": "Attr_Finances_1.png"
@@ -4074,25 +4074,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b1/q09/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set34",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b1/q09/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set34",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b1/q09/a2_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set34",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b1/q09/a2_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set34",
   "icon": "Attr_Finances_2.png"
@@ -4110,25 +4110,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b1/q10/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set35",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b1/q10/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set35",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b1/q10/a1_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set35",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b1/q10/a1_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set35",
   "icon": "Attr_Finances_0.png"
@@ -4146,25 +4146,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b1/q10/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set35",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b1/q10/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set35",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b1/q10/a2_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set35",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b1/q10/a2_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set35",
   "icon": "Attr_Finances_2.png"
@@ -4182,25 +4182,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b1/q11/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set41",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b1/q11/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set41",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b1/q11/a1_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set41",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b1/q11/a1_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set41",
   "icon": "Attr_Finances_0.png"
@@ -4218,25 +4218,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b1/q11/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set41",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b1/q11/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set41",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b1/q11/a2_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set41",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b1/q11/a2_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set41",
   "icon": "Attr_Finances_1.png"
@@ -4254,25 +4254,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b1/q12/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set48",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b1/q12/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set48",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b1/q12/a1_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set48",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b1/q12/a1_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set48",
   "icon": "Attr_Finances_2.png"
@@ -4290,25 +4290,25 @@
   "icon": "Attr_PHSM_2.png"
  },
  "OLD/b1/q12/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set48",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b1/q12/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set48",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b1/q12/a2_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set48",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b1/q12/a2_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set48",
   "icon": "Attr_Finances_0.png"
@@ -4326,25 +4326,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b2/q01/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set11",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b2/q01/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set11",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b2/q01/a1_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set11",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b2/q01/a1_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set11",
   "icon": "Attr_Finances_0.png"
@@ -4362,25 +4362,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b2/q01/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set11",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b2/q01/a2_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set11",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b2/q01/a2_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set11",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b2/q01/a2_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set11",
   "icon": "Attr_Finances_2.png"
@@ -4398,25 +4398,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b2/q02/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set14",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b2/q02/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set14",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b2/q02/a1_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set14",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b2/q02/a1_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set14",
   "icon": "Attr_Finances_1.png"
@@ -4434,25 +4434,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b2/q02/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set14",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b2/q02/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set14",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b2/q02/a2_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set14",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b2/q02/a2_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set14",
   "icon": "Attr_Finances_2.png"
@@ -4470,25 +4470,25 @@
   "icon": "Attr_PHSM_2.png"
  },
  "OLD/b2/q03/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set15",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b2/q03/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set15",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b2/q03/a1_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set15",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b2/q03/a1_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set15",
   "icon": "Attr_Finances_1.png"
@@ -4506,25 +4506,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b2/q03/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set15",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b2/q03/a2_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set15",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b2/q03/a2_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set15",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b2/q03/a2_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set15",
   "icon": "Attr_Finances_0.png"
@@ -4542,25 +4542,25 @@
   "icon": "Attr_PHSM_2.png"
  },
  "OLD/b2/q04/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set21",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b2/q04/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set21",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b2/q04/a1_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set21",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b2/q04/a1_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set21",
   "icon": "Attr_Finances_0.png"
@@ -4578,25 +4578,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b2/q04/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set21",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b2/q04/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set21",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b2/q04/a2_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set21",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b2/q04/a2_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set21",
   "icon": "Attr_Finances_1.png"
@@ -4614,25 +4614,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b2/q05/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set26",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b2/q05/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set26",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b2/q05/a1_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set26",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b2/q05/a1_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set26",
   "icon": "Attr_Finances_1.png"
@@ -4650,25 +4650,25 @@
   "icon": "Attr_PHSM_2.png"
  },
  "OLD/b2/q05/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set26",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b2/q05/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set26",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b2/q05/a2_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set26",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b2/q05/a2_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set26",
   "icon": "Attr_Finances_0.png"
@@ -4686,25 +4686,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b2/q06/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set32",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b2/q06/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set32",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b2/q06/a1_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set32",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b2/q06/a1_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set32",
   "icon": "Attr_Finances_1.png"
@@ -4722,25 +4722,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b2/q06/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set32",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b2/q06/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set32",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b2/q06/a2_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set32",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b2/q06/a2_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set32",
   "icon": "Attr_Finances_0.png"
@@ -4758,25 +4758,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b2/q07/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set37",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b2/q07/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set37",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b2/q07/a1_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set37",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b2/q07/a1_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set37",
   "icon": "Attr_Finances_2.png"
@@ -4794,25 +4794,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b2/q07/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set37",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b2/q07/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set37",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b2/q07/a2_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set37",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b2/q07/a2_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set37",
   "icon": "Attr_Finances_0.png"
@@ -4830,25 +4830,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b2/q08/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set38",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b2/q08/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set38",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b2/q08/a1_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set38",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b2/q08/a1_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set38",
   "icon": "Attr_Finances_2.png"
@@ -4866,25 +4866,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b2/q08/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set38",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b2/q08/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set38",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b2/q08/a2_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set38",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b2/q08/a2_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set38",
   "icon": "Attr_Finances_0.png"
@@ -4902,25 +4902,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b2/q09/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set40",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b2/q09/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set40",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b2/q09/a1_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set40",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b2/q09/a1_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set40",
   "icon": "Attr_Finances_2.png"
@@ -4938,25 +4938,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b2/q09/a2_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set40",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b2/q09/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set40",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b2/q09/a2_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set40",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b2/q09/a2_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set40",
   "icon": "Attr_Finances_0.png"
@@ -4974,25 +4974,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b2/q10/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set43",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b2/q10/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set43",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b2/q10/a1_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set43",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b2/q10/a1_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set43",
   "icon": "Attr_Finances_0.png"
@@ -5010,25 +5010,25 @@
   "icon": "Attr_PHSM_2.png"
  },
  "OLD/b2/q10/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set43",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b2/q10/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set43",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b2/q10/a2_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set43",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b2/q10/a2_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set43",
   "icon": "Attr_Finances_1.png"
@@ -5046,25 +5046,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b2/q11/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set45",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b2/q11/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set45",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b2/q11/a1_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set45",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b2/q11/a1_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set45",
   "icon": "Attr_Finances_2.png"
@@ -5082,25 +5082,25 @@
   "icon": "Attr_PHSM_2.png"
  },
  "OLD/b2/q11/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set45",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b2/q11/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set45",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b2/q11/a2_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set45",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b2/q11/a2_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set45",
   "icon": "Attr_Finances_0.png"
@@ -5118,25 +5118,25 @@
   "icon": "Attr_PHSM_2.png"
  },
  "OLD/b2/q12/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set46",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b2/q12/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set46",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b2/q12/a1_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set46",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b2/q12/a1_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set46",
   "icon": "Attr_Finances_2.png"
@@ -5154,25 +5154,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b2/q12/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set46",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b2/q12/a2_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set46",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b2/q12/a2_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set46",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b2/q12/a2_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set46",
   "icon": "Attr_Finances_1.png"
@@ -5190,25 +5190,25 @@
   "icon": "Attr_PHSM_2.png"
  },
  "OLD/b3/q01/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set1",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b3/q01/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set1",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b3/q01/a1_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set1",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b3/q01/a1_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set1",
   "icon": "Attr_Finances_2.png"
@@ -5226,25 +5226,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b3/q01/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set1",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b3/q01/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set1",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b3/q01/a2_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set1",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b3/q01/a2_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set1",
   "icon": "Attr_Finances_0.png"
@@ -5262,25 +5262,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b3/q02/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set2",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b3/q02/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set2",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b3/q02/a1_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set2",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b3/q02/a1_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set2",
   "icon": "Attr_Finances_0.png"
@@ -5298,25 +5298,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b3/q02/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set2",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b3/q02/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set2",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b3/q02/a2_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set2",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b3/q02/a2_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set2",
   "icon": "Attr_Finances_1.png"
@@ -5334,25 +5334,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b3/q03/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set9",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b3/q03/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set9",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b3/q03/a1_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set9",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b3/q03/a1_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set9",
   "icon": "Attr_Finances_0.png"
@@ -5370,25 +5370,25 @@
   "icon": "Attr_PHSM_2.png"
  },
  "OLD/b3/q03/a2_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set9",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b3/q03/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set9",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b3/q03/a2_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set9",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b3/q03/a2_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set9",
   "icon": "Attr_Finances_2.png"
@@ -5406,25 +5406,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b3/q04/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set12",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b3/q04/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set12",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b3/q04/a1_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set12",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b3/q04/a1_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set12",
   "icon": "Attr_Finances_0.png"
@@ -5442,25 +5442,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b3/q04/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set12",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b3/q04/a2_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set12",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b3/q04/a2_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set12",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b3/q04/a2_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set12",
   "icon": "Attr_Finances_1.png"
@@ -5478,25 +5478,25 @@
   "icon": "Attr_PHSM_2.png"
  },
  "OLD/b3/q05/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set13",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b3/q05/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set13",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b3/q05/a1_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set13",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b3/q05/a1_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set13",
   "icon": "Attr_Finances_2.png"
@@ -5514,25 +5514,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b3/q05/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set13",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b3/q05/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set13",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b3/q05/a2_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set13",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b3/q05/a2_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set13",
   "icon": "Attr_Finances_1.png"
@@ -5550,25 +5550,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b3/q06/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set23",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b3/q06/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set23",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b3/q06/a1_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set23",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b3/q06/a1_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set23",
   "icon": "Attr_Finances_0.png"
@@ -5586,25 +5586,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b3/q06/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set23",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b3/q06/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set23",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b3/q06/a2_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set23",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b3/q06/a2_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set23",
   "icon": "Attr_Finances_1.png"
@@ -5622,25 +5622,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b3/q07/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set25",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b3/q07/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set25",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b3/q07/a1_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set25",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b3/q07/a1_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set25",
   "icon": "Attr_Finances_2.png"
@@ -5658,25 +5658,25 @@
   "icon": "Attr_PHSM_2.png"
  },
  "OLD/b3/q07/a2_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set25",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b3/q07/a2_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set25",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b3/q07/a2_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set25",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b3/q07/a2_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set25",
   "icon": "Attr_Finances_1.png"
@@ -5694,25 +5694,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b3/q08/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set27",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b3/q08/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set27",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b3/q08/a1_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set27",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b3/q08/a1_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set27",
   "icon": "Attr_Finances_2.png"
@@ -5730,25 +5730,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b3/q08/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set27",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b3/q08/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set27",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b3/q08/a2_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set27",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b3/q08/a2_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set27",
   "icon": "Attr_Finances_0.png"
@@ -5766,25 +5766,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b3/q09/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set31",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b3/q09/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set31",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b3/q09/a1_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set31",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b3/q09/a1_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set31",
   "icon": "Attr_Finances_1.png"
@@ -5802,25 +5802,25 @@
   "icon": "Attr_PHSM_2.png"
  },
  "OLD/b3/q09/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set31",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b3/q09/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set31",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b3/q09/a2_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set31",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b3/q09/a2_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set31",
   "icon": "Attr_Finances_2.png"
@@ -5838,25 +5838,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b3/q10/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set36",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b3/q10/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set36",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b3/q10/a1_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set36",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b3/q10/a1_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set36",
   "icon": "Attr_Finances_0.png"
@@ -5874,25 +5874,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b3/q10/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set36",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b3/q10/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set36",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b3/q10/a2_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set36",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b3/q10/a2_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set36",
   "icon": "Attr_Finances_2.png"
@@ -5910,25 +5910,25 @@
   "icon": "Attr_PHSM_2.png"
  },
  "OLD/b3/q11/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set39",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b3/q11/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set39",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b3/q11/a1_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set39",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b3/q11/a1_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set39",
   "icon": "Attr_Finances_1.png"
@@ -5946,25 +5946,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b3/q11/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set39",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b3/q11/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set39",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b3/q11/a2_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set39",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b3/q11/a2_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set39",
   "icon": "Attr_Finances_0.png"
@@ -5982,25 +5982,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b3/q12/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set42",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b3/q12/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set42",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b3/q12/a1_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set42",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b3/q12/a1_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set42",
   "icon": "Attr_Finances_1.png"
@@ -6018,25 +6018,25 @@
   "icon": "Attr_PHSM_2.png"
  },
  "OLD/b3/q12/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set42",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b3/q12/a2_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set42",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b3/q12/a2_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set42",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b3/q12/a2_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set42",
   "icon": "Attr_Finances_0.png"
@@ -6054,25 +6054,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b4/q01/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set3",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b4/q01/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set3",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b4/q01/a1_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set3",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b4/q01/a1_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set3",
   "icon": "Attr_Finances_0.png"
@@ -6090,25 +6090,25 @@
   "icon": "Attr_PHSM_2.png"
  },
  "OLD/b4/q01/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set3",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b4/q01/a2_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set3",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b4/q01/a2_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set3",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b4/q01/a2_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set3",
   "icon": "Attr_Finances_1.png"
@@ -6126,25 +6126,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b4/q02/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set6",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b4/q02/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set6",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b4/q02/a1_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set6",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b4/q02/a1_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set6",
   "icon": "Attr_Finances_0.png"
@@ -6162,25 +6162,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b4/q02/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set6",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b4/q02/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set6",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b4/q02/a2_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set6",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b4/q02/a2_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set6",
   "icon": "Attr_Finances_2.png"
@@ -6198,25 +6198,25 @@
   "icon": "Attr_PHSM_2.png"
  },
  "OLD/b4/q03/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set8",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b4/q03/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set8",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b4/q03/a1_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set8",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b4/q03/a1_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set8",
   "icon": "Attr_Finances_0.png"
@@ -6234,25 +6234,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b4/q03/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set8",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b4/q03/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set8",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b4/q03/a2_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set8",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b4/q03/a2_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set8",
   "icon": "Attr_Finances_2.png"
@@ -6270,25 +6270,25 @@
   "icon": "Attr_PHSM_2.png"
  },
  "OLD/b4/q04/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set10",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b4/q04/a1_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set10",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b4/q04/a1_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set10",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b4/q04/a1_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set10",
   "icon": "Attr_Finances_0.png"
@@ -6306,25 +6306,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b4/q04/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set10",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b4/q04/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set10",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b4/q04/a2_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set10",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b4/q04/a2_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set10",
   "icon": "Attr_Finances_2.png"
@@ -6342,25 +6342,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b4/q05/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set17",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b4/q05/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set17",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b4/q05/a1_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set17",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b4/q05/a1_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set17",
   "icon": "Attr_Finances_2.png"
@@ -6378,25 +6378,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b4/q05/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set17",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b4/q05/a2_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set17",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b4/q05/a2_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set17",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b4/q05/a2_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set17",
   "icon": "Attr_Finances_0.png"
@@ -6414,25 +6414,25 @@
   "icon": "Attr_PHSM_2.png"
  },
  "OLD/b4/q06/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set20",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b4/q06/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set20",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b4/q06/a1_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set20",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b4/q06/a1_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set20",
   "icon": "Attr_Finances_1.png"
@@ -6450,25 +6450,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b4/q06/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set20",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b4/q06/a2_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set20",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b4/q06/a2_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set20",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b4/q06/a2_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set20",
   "icon": "Attr_Finances_2.png"
@@ -6486,25 +6486,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b4/q07/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set22",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b4/q07/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set22",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b4/q07/a1_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set22",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b4/q07/a1_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set22",
   "icon": "Attr_Finances_1.png"
@@ -6522,25 +6522,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b4/q07/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set22",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b4/q07/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set22",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b4/q07/a2_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set22",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b4/q07/a2_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set22",
   "icon": "Attr_Finances_0.png"
@@ -6558,25 +6558,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b4/q08/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set24",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b4/q08/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set24",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b4/q08/a1_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set24",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b4/q08/a1_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set24",
   "icon": "Attr_Finances_0.png"
@@ -6594,25 +6594,25 @@
   "icon": "Attr_PHSM_2.png"
  },
  "OLD/b4/q08/a2_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set24",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b4/q08/a2_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set24",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b4/q08/a2_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set24",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b4/q08/a2_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set24",
   "icon": "Attr_Finances_1.png"
@@ -6630,25 +6630,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b4/q09/a1_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set28",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b4/q09/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set28",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b4/q09/a1_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set28",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b4/q09/a1_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set28",
   "icon": "Attr_Finances_0.png"
@@ -6666,25 +6666,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b4/q09/a2_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set28",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b4/q09/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set28",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b4/q09/a2_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set28",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b4/q09/a2_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set28",
   "icon": "Attr_Finances_2.png"
@@ -6702,25 +6702,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b4/q10/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set30",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b4/q10/a1_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set30",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b4/q10/a1_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set30",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b4/q10/a1_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set30",
   "icon": "Attr_Finances_0.png"
@@ -6738,25 +6738,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b4/q10/a2_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set30",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b4/q10/a2_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set30",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b4/q10/a2_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set30",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b4/q10/a2_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set30",
   "icon": "Attr_Finances_1.png"
@@ -6774,25 +6774,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b4/q11/a1_DURATION.png": {
-  "alt": "Duration: 6 months",
+  "alt": "Duration of measures: 6 months",
   "label": "6 months",
   "set": "set44",
   "icon": "Attr_Duration_6.png"
  },
  "OLD/b4/q11/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set44",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b4/q11/a1_DEATH.png": {
-  "alt": "Death: 150 deaths",
+  "alt": "Deaths (per day): 150 deaths",
   "label": "150 deaths",
   "set": "set44",
   "icon": "Attr_Death_150.png"
  },
  "OLD/b4/q11/a1_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set44",
   "icon": "Attr_Finances_1.png"
@@ -6810,25 +6810,25 @@
   "icon": "Attr_PHSM_2.png"
  },
  "OLD/b4/q11/a2_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set44",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b4/q11/a2_INFECTION.png": {
-  "alt": "Infection: 90% risk",
+  "alt": "Infection (anyone in your household): 90% risk",
   "label": "90% risk",
   "set": "set44",
   "icon": "Attr_Infection_90.png"
  },
  "OLD/b4/q11/a2_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set44",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b4/q11/a2_FINANCES.png": {
-  "alt": "Finances: No impact",
+  "alt": "Local business closures: No impact",
   "label": "No impact",
   "set": "set44",
   "icon": "Attr_Finances_0.png"
@@ -6846,25 +6846,25 @@
   "icon": "Attr_PHSM_0.png"
  },
  "OLD/b4/q12/a1_DURATION.png": {
-  "alt": "Duration: 9 months",
+  "alt": "Duration of measures: 9 months",
   "label": "9 months",
   "set": "set47",
   "icon": "Attr_Duration_9.png"
  },
  "OLD/b4/q12/a1_INFECTION.png": {
-  "alt": "Infection: 25% risk",
+  "alt": "Infection (anyone in your household): 25% risk",
   "label": "25% risk",
   "set": "set47",
   "icon": "Attr_Infection_25.png"
  },
  "OLD/b4/q12/a1_DEATH.png": {
-  "alt": "Death: 100 deaths",
+  "alt": "Deaths (per day): 100 deaths",
   "label": "100 deaths",
   "set": "set47",
   "icon": "Attr_Death_100.png"
  },
  "OLD/b4/q12/a1_FINANCES.png": {
-  "alt": "Finances: 2 in 5 close",
+  "alt": "Local business closures: 2 in 5 close",
   "label": "2 in 5 close",
   "set": "set47",
   "icon": "Attr_Finances_2.png"
@@ -6882,25 +6882,25 @@
   "icon": "Attr_PHSM_1.png"
  },
  "OLD/b4/q12/a2_DURATION.png": {
-  "alt": "Duration: 3 months",
+  "alt": "Duration of measures: 3 months",
   "label": "3 months",
   "set": "set47",
   "icon": "Attr_Duration_3.png"
  },
  "OLD/b4/q12/a2_INFECTION.png": {
-  "alt": "Infection: 50% risk",
+  "alt": "Infection (anyone in your household): 50% risk",
   "label": "50% risk",
   "set": "set47",
   "icon": "Attr_Infection_50.png"
  },
  "OLD/b4/q12/a2_DEATH.png": {
-  "alt": "Death: 50 deaths",
+  "alt": "Deaths (per day): 50 deaths",
   "label": "50 deaths",
   "set": "set47",
   "icon": "Attr_Death_50.png"
  },
  "OLD/b4/q12/a2_FINANCES.png": {
-  "alt": "Finances: 1 in 5 close",
+  "alt": "Local business closures: 1 in 5 close",
   "label": "1 in 5 close",
   "set": "set47",
   "icon": "Attr_Finances_1.png"

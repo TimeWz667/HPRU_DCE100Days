@@ -1,0 +1,28 @@
+stamp: 1203_001
+created: 2026-12-03T14:26:20+00:00
+tool: node v22.23.5, survey_formatter/build/export-qualtrics.mjs
+git_commit: cbc0b2869c9ff581cbd6a4155f349633ec58403e
+sources_uncommitted: no
+design: CHD (CHD pilot)
+choice_sets: Surveys/Survey_CHD_pilot.csv (md5 e150985d53ad6ae27aad959b343cfe51)
+attributes: def/attributes_chd.json (md5 b4d567c9cee8c482d0cbf5a3b54a488d)
+blocks: 1, 2, 3, 4
+questions_per_block: 1=12, 2=12, 3=12, 4=12
+cells: text
+pipe_titles: no
+icon_base: https://cdn.jsdelivr.net/gh/TimeWz667/HPRU_DCE100Days@main/Icons/
+image_base: https://cdn.jsdelivr.net/gh/TimeWz667/HPRU_DCE100Days@release/survey_formatter/dist/ (not used with cells text)
+row_order: PHSM, DURATION, INFECTION, HOSP, EDUCATION, VACCINE
+row_titles:
+  PHSM = Measures
+  DURATION = Duration of measures
+  INFECTION = Infection (anyone in your household)
+  HOSP = Hospital admissions (per day)
+  EDUCATION = Education
+  VACCINE = Vaccine
+outputs:
+  CHD_block1_1203_001.txt
+  CHD_block2_1203_001.txt
+  CHD_block3_1203_001.txt
+  CHD_block4_1203_001.txt
+  CHD_all_blocks_1203_001.txt
