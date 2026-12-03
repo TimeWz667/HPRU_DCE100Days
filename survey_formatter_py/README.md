@@ -13,14 +13,14 @@ python survey_formatter_py/export_qualtrics.py --design CHD
 python survey_formatter_py/export_qualtrics.py --design OLD --block 1
 ```
 
-Same as `npm run export-qualtrics`: writes `<design>_block<N>.txt` and `<design>_all_blocks.txt` (Advanced Format) to `out_qualtrics/` at the repo root.
+Same as `npm run export-qualtrics`: writes `<design>_block<N>_<stamp>.txt` and `<design>_all_blocks_<stamp>.txt` (Advanced Format) to `out_qualtrics/` at the repo root. Each run adds a stamp `<yyyymmdd>T<hhmmss>_<seq>` (local time, then a run number that counts up in the output folder) to every file name, e.g. `CHD_block1_20261203T142530_001.txt`, and writes `meta_<stamp>.txt` with the settings (design, blocks, cells, pipe titles, image and icon hosts), the source files with their MD5, the git commit, and the list of output files. Node and Python runs share the run number when they write to the same folder; apart from the stamp, the `created` and `tool` lines, their files are identical.
 
 | Option | Meaning |
 | --- | --- |
 | `--design` | `CHD` or `OLD` (also `CHD_nocross`, `OLD_nocross`) |
 | `--block N` | Only block N |
 | `--cells text\|image` | `text` (default): icon and label as separate image and text, styled for phones. `image`: compiled PNG cells |
-| `--pipe-titles yes` | Row titles as embedded-data pipes; also writes `<design>_survey_flow_fields.txt` with the fields to set in the Survey Flow |
+| `--pipe-titles yes` | Row titles as embedded-data pipes; also writes `<design>_survey_flow_fields_<stamp>.txt` with the fields to set in the Survey Flow |
 | `--base URL` | Image host for `--cells image` (default: jsDelivr, `release` branch) |
 | `--out DIR` | Output folder instead of `out_qualtrics/` |
 

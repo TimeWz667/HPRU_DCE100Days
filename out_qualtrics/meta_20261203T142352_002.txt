@@ -1,0 +1,28 @@
+stamp: 20261203T142352_002
+created: 2026-12-03T14:23:52+00:00
+tool: node v22.23.5, survey_formatter/build/export-qualtrics.mjs
+git_commit: 72755c9e5e3d1c0c924476a0513fe6d4dbc5ddd4
+sources_uncommitted: no
+design: OLD (OLD pilot)
+choice_sets: Surveys/Survey_OLD_pilot.csv (md5 72a43cb0a85aa01fb16697b1da51642b)
+attributes: def/attributes_old.json (md5 9adfbf154fa6114929b8e5eab8ec8742)
+blocks: 1, 2, 3, 4
+questions_per_block: 1=12, 2=12, 3=12, 4=12
+cells: text
+pipe_titles: no
+icon_base: https://cdn.jsdelivr.net/gh/TimeWz667/HPRU_DCE100Days@main/Icons/
+image_base: https://cdn.jsdelivr.net/gh/TimeWz667/HPRU_DCE100Days@release/survey_formatter/dist/ (not used with cells text)
+row_order: PHSM, DURATION, INFECTION, DEATH, FINANCES, VACCINE
+row_titles:
+  PHSM = Measures
+  DURATION = Duration of measures
+  INFECTION = Infection (anyone in your household)
+  DEATH = Deaths (per day)
+  FINANCES = Local business closures
+  VACCINE = Vaccine
+outputs:
+  OLD_block1_20261203T142352_002.txt
+  OLD_block2_20261203T142352_002.txt
+  OLD_block3_20261203T142352_002.txt
+  OLD_block4_20261203T142352_002.txt
+  OLD_all_blocks_20261203T142352_002.txt
