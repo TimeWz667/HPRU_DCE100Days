@@ -6,7 +6,7 @@ library(jsonlite)
 
 sub_sel <- c(1, 2, 6, 7)
 
-attributes <- jsonlite::read_json(here::here("def", "attributes.json"))
+attributes <- jsonlite::read_json(here::here("def", "attributes_template.json"))
 
 
 list_features <- sapply(attributes, \(x) x$name)
