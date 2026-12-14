@@ -55,7 +55,7 @@
     "name_display": "Vaccine",
     "levels": [
       {"value": 0, "text": "Not available"},
-      {"value": 1, "text": "Probably available"}
+      {"value": 1, "text": "Available"}
     ]
   }
 ]
