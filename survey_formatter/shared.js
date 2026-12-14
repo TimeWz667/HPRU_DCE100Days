@@ -41,6 +41,23 @@ export function parseDefs(defs, file = 'attribute definitions') {
   return { order, titles };
 }
 
+// Set each cell label from the level text in def/*.json, looked up by its code (<KEY>_C).
+// The CSV's own label columns are written when the design is generated, so they go stale when a level
+// is reworded in the JSON. The codes are the design; the JSON is the wording.
+export function applyLevels(rows, defs, file = 'attribute definitions') {
+  for (const a of defs) {
+    const key = a.name_short;
+    const texts = Object.fromEntries((a.levels ?? []).map(lv => [String(lv.value), lv.text]));
+    for (const r of rows) {
+      const code = r[`${key}_C`];
+      if (code === undefined) continue;
+      if (!(code in texts)) throw new Error(`${file}: ${key} has no level with value ${code} (block ${r.Block}, ${r.Set}, ${r.Alt})`);
+      r[key] = texts[code];
+    }
+  }
+  return rows;
+}
+
 export function parseCsv(text) {
   const rows = [];
   let row = [], field = '', quoted = false;

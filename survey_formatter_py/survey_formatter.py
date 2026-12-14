@@ -60,6 +60,25 @@ def parse_defs(defs, file='attribute definitions'):
     return order, titles
 
 
+def apply_levels(rows, defs, file='attribute definitions'):
+    """Set each cell label from the level text in def/*.json, looked up by its code (<KEY>_C).
+
+    The CSV's own label columns are written when the design is generated, so they go stale when a level
+    is reworded in the JSON. The codes are the design; the JSON is the wording.
+    """
+    for a in defs:
+        key = a['name_short']
+        texts = {str(lv['value']): lv['text'] for lv in a.get('levels', [])}
+        for r in rows:
+            code = r.get(f'{key}_C')
+            if code is None:
+                continue
+            if code not in texts:
+                raise ValueError(f'{file}: {key} has no level with value {code} (block {r["Block"]}, {r["Set"]}, {r["Alt"]})')
+            r[key] = texts[code]
+    return rows
+
+
 def parse_csv(text):
     """Same rules as shared.js parseCsv: blank lines skipped, values trimmed, header kept as is."""
     rows, row, field, quoted = [], [], '', False
@@ -123,6 +142,7 @@ def load_design(version):
     _, rows = parse_csv((ROOT / 'Surveys' / version['file']).read_text(encoding='utf-8'))
     defs = json.loads((ROOT / 'def' / version['attrs']).read_text(encoding='utf-8'))
     order, titles = parse_defs(defs, version['attrs'])
+    apply_levels(rows, defs, version['attrs'])
     return rows, order, titles
 
 

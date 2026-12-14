@@ -6,6 +6,8 @@ It does not compile the cell images (`dist/`); use `npm run compile` in `survey_
 
 Run from the repo root.
 
+The choice sets (which level codes go in each question) come from `Surveys/*.csv`. The wording comes from `def/*.json`: row titles from `name_display`, and cell labels from `levels[].text`, looked up by the CSV's `<KEY>_C` code. So a reworded level in the JSON shows on the next run without regenerating the CSV; the CSV's own label columns are ignored.
+
 ## Qualtrics import files
 
 ```bash

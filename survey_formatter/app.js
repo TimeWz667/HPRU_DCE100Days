@@ -1,4 +1,4 @@
-import { ACTIVE_VERSIONS, VERSIONS, groupByBlock, parseCsv, parseDefs, questionHtml, titleField } from './shared.js';
+import { ACTIVE_VERSIONS, VERSIONS, applyLevels, groupByBlock, parseCsv, parseDefs, questionHtml, titleField } from './shared.js';
 
 const SURVEY_DIR = '../Surveys/';
 const DEF_DIR = '../def/';
@@ -120,7 +120,9 @@ async function loadVersion(file) {
     const { attrs } = VERSIONS.find(v => v.file === file);
     const [csv, def] = await Promise.all([fetchOk(SURVEY_DIR + file), fetchOk(DEF_DIR + attrs)]);
     const { rows } = parseCsv(await csv.text());
-    ({ order: state.order, titles: state.titles } = parseDefs(await def.json(), attrs));
+    const defs = await def.json();
+    ({ order: state.order, titles: state.titles } = parseDefs(defs, attrs));
+    applyLevels(rows, defs, attrs);
     state.blocks = groupByBlock(rows);
     state.block = Object.keys(state.blocks)[0];
   } catch (err) {

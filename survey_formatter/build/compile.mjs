@@ -6,7 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { GlobalFonts, createCanvas, loadImage } from '@napi-rs/canvas';
 import sharp from 'sharp';
-import { ACTIVE_VERSIONS, ATTRIBUTES, altText, groupByBlock, imagePath, parseCsv, parseDefs } from '../shared.js';
+import { ACTIVE_VERSIONS, ATTRIBUTES, altText, applyLevels, groupByBlock, imagePath, parseCsv, parseDefs } from '../shared.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const OUT = path.join(ROOT, 'survey_formatter', 'dist');
@@ -39,7 +39,9 @@ const args = Object.fromEntries(process.argv.slice(2).reduce((acc, a, i, all) =>
 
 async function loadDesign(version) {
   const { rows } = parseCsv(await readFile(path.join(ROOT, 'Surveys', version.file), 'utf8'));
-  const { order, titles } = parseDefs(JSON.parse(await readFile(path.join(ROOT, 'def', version.attrs), 'utf8')), version.attrs);
+  const defs = JSON.parse(await readFile(path.join(ROOT, 'def', version.attrs), 'utf8'));
+  const { order, titles } = parseDefs(defs, version.attrs);
+  applyLevels(rows, defs, version.attrs);
   return { rows, order, titles };
 }
 

@@ -17,8 +17,8 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
-from survey_formatter import (ICON_BASE, IMAGE_BASE, ROOT, find_version, group_by_block, parse_args, parse_csv,
-                              parse_defs, question_html, title_field, truthy)
+from survey_formatter import (ICON_BASE, IMAGE_BASE, ROOT, apply_levels, find_version, group_by_block, parse_args,
+                              parse_csv, parse_defs, question_html, title_field, truthy)
 
 
 
@@ -69,7 +69,9 @@ def main(argv):
     csv_rel, defs_rel = f"Surveys/{version['file']}", f"def/{version['attrs']}"
     csv_bytes, defs_bytes = (ROOT / csv_rel).read_bytes(), (ROOT / defs_rel).read_bytes()
     _, rows = parse_csv(csv_bytes.decode('utf-8'))
-    order, titles = parse_defs(json.loads(defs_bytes.decode('utf-8')), version['attrs'])
+    defs = json.loads(defs_bytes.decode('utf-8'))
+    order, titles = parse_defs(defs, version['attrs'])
+    apply_levels(rows, defs, version['attrs'])  # labels from def/*.json, not the CSV's label columns
     blocks = group_by_block(rows)
 
     # Run stamp

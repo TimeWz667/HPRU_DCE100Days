@@ -11,7 +11,7 @@ import { createHash } from 'node:crypto';
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { ICON_BASE, VERSIONS, groupByBlock, parseCsv, parseDefs, questionHtml, titleField } from '../shared.js';
+import { ICON_BASE, VERSIONS, applyLevels, groupByBlock, parseCsv, parseDefs, questionHtml, titleField } from '../shared.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 // Same image host as the app's copied HTML (jsDelivr serving the release branch)
@@ -34,7 +34,9 @@ const csvRel = `Surveys/${version.file}`, defsRel = `def/${version.attrs}`;
 const csvText = await readFile(path.join(ROOT, csvRel), 'utf8');
 const defsText = await readFile(path.join(ROOT, defsRel), 'utf8');
 const { rows } = parseCsv(csvText);
-const { order, titles } = parseDefs(JSON.parse(defsText), version.attrs);
+const defs = JSON.parse(defsText);
+const { order, titles } = parseDefs(defs, version.attrs);
+applyLevels(rows, defs, version.attrs); // labels from def/*.json, not the CSV's label columns
 const blocks = groupByBlock(rows);
 
 // Advanced Format reads the question text up to the next [[tag]], so keep the HTML on one line
